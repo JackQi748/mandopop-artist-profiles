@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>李宗盛 JONATHAN LEE｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"JONATHAN";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.04</div>
+    <h1>李宗盛<small>JONATHAN LEE · 1958—</small></h1>
+    <p class="lead">他不唱高音，也不靠舞台，却写出了华语流行乐里最像“人”的歌。李宗盛以《山丘》《当爱已成往事》《爱如潮水》《女人花》把普通人的情感、失败与和解写进歌词，让流行歌成为一代人理解自己的方式。这是一份关于“词曲作者如何成为时代代言人”的档案。</p>
+    <div class="meta"><span><b>出生</b> 1958.07.19 · 中国台湾台北</span><span><b>出道</b> 1980年代</span><span><b>活跃</b> 1980年代 — 至今</span><span><b>身份</b> 词曲作者 / 制作人 / 歌手</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位音乐人，是<span class="hl">李宗盛（Jonathan Lee）</span>。如果只用一句话概括他：<b>他是华语流行乐最伟大的“叙事者”——用最平凡的词语，写出最深的情感</b>。他写的《爱如潮水》《当爱已成往事》《女人花》《山丘》，几乎每一首都像一段人生自白。他不是以唱功取胜的歌手，却被称为“华语流行音乐教父”之一。接下来的这份档案，我会从他的成长、作品、舞台与行业位置，完整地讲一遍他的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① 从木匠到音乐人</h3><p class="sub">出身普通家庭，早年做过木匠、卖过锅碗瓢盆，靠一把吉他写出人生况味，词曲里满是生活的质感。</p></div><div class="card"><h3>② 李氏情歌</h3><p class="sub">以口语化的歌词、叙事性的旋律，写出都市人的爱与失落，定义了华语情歌的“理性深情”一脉。</p></div><div class="card"><h3>③ 幕后教父</h3><p class="sub">作为制作人为张艾嘉、林忆莲、辛晓琪、梁静茹等打造经典，深刻影响了华语流行乐的创作生态。</p></div></div>
+    <div class="stats"><div class="stat"><b>1958</b><span>出生年份</span></div><div class="stat"><b>1980s</b><span>进入乐坛</span></div><div class="stat"><b>200+</b><span>创作歌曲</span></div><div class="stat"><b>2013</b><span>《山丘》现象</span></div><div class="stat"><b>多届</b><span>金曲奖得主</span></div><div class="stat"><b>至今</b><span>持续创作</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>李宗盛</td><th>英文名</th><td>Jonathan Lee</td></tr><tr><th>昵称</th><td>小李、宗盛哥</td><th>出生</th><td>1958年7月19日，中国台湾台北市</td></tr><tr><th>籍贯</th><td>广西桂林（祖籍）</td><th>星座 / 血型</th><td>巨蟹座 / O 型</td></tr><tr><th>学历</th><td>台北工专毕业</td><th>职业</th><td>词曲作者、音乐制作人、歌手</td></tr><tr><th>出道作品</th><td>《爱如潮水》（1989，为张信哲创作）</td><th>代表曲目</th><td>《山丘》《当爱已成往事》《爱如潮水》《女人花》《鬼迷心窍》《凡人歌》《明天你是否爱我》《给自己的歌》</td></tr><tr><th>唱片公司</th><td>滚石唱片 → 相信音乐</td><th>活跃地区</th><td>中国台湾、中国大陆、中国香港、东南亚</td></tr><tr><th>圈内标签</th><td colspan="3">“华语流行音乐教父”“词曲界的鲁迅”；与罗大佑并称华语流行最重要的两位创作人。</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：从工地到录音室</h2></div>
+    <div class="grid g2"><div class="card"><h3>普通家庭的生活底色</h3><p>李宗盛出生于台北一个普通家庭，父亲是公务员。他并非音乐世家出身，早年就读台北工专，毕业后曾做过木匠、推销员，卖过厨房用品。这些底层的生活经历，成为他日后歌词里最珍贵的质感来源。</p><p>他20岁左右开始学吉他，和朋友组成“木吉他合唱团”，在民歌餐厅驻唱。1980年代初期，他进入滚石唱片，从幕后制作助理做起。</p></div><div class="card"><h3>为别人写歌的岁月</h3><p>1980年代中期起，李宗盛开始为其他歌手写歌制作，先后为张艾嘉、潘越云、陈淑桦、辛晓琪、林忆莲等打造经典，逐渐确立“金牌制作人”地位。</p><p>他的歌词以口语化、叙事性见长，善于捕捉都市人在爱情与生活中的细微心理。1989年为张信哲写的《爱如潮水》成为华语情歌典范，从此“李氏情歌”成为一个时代的声音标签。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：从金牌幕后到人生歌者</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1980年代</div><h4>幕后崛起：金牌制作人</h4><p>加入滚石唱片，为潘越云、张艾嘉、陈淑桦等制作专辑。以《爱如潮水》《女人花》等作品定义华语都市情歌的范式，成为最具影响力的制作人之一。</p></div><div class="t-item"><div class="t-year">1990年代</div><h4>巅峰期：词曲双栖</h4><p>创作《当爱已成往事》《鬼迷心窍》《凡人歌》等经典，并与林忆莲合作《当爱已成往事》等合唱。个人专辑《男人三十》等作品以中年视角书写人生，广受好评。</p></div><div class="t-item"><div class="t-year">2000年代</div><h4>沉淀与整合</h4><p>减少产量，转向选秀评审与音乐教育。为梁静茹打造《勇气》《暖暖》等代表作，继续发掘与培养新生代歌手。</p></div><div class="t-item"><div class="t-year">2010年代</div><h4>《山丘》与人生叙事</h4><p>2013年发行《山丘》，以中年回望的口吻写出一代人的共鸣，获金曲奖年度歌曲。此后频繁举办“既然青春留不住”主题巡演，以谈话+演唱的形式与听众对话。</p></div><div class="t-item"><div class="t-year">2020年代</div><h4>经典化与传承</h4><p>持续参与音乐节目与演唱会，2020年代多次在大陆巡演。《给自己的歌》《山丘》等作品被新一代听众发现，他被公认为华语流行乐最重要的词曲作者之一。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="best" data-date="19890800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>爱如潮水（创作） <span class="tag gold">经典</span></h3><div class="album-date">1989 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">为张信哲创作的招牌情歌，奠定“李氏情歌”的范式。</p>
+      <div class="tracks"><span class="hi">爱如潮水</span><span class="hi">难以抗拒你容颜</span><span class="hi">有一点动心</span><span>你是我的全部</span><span>不想告诉你</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19900500">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>凡人歌 <span class="tag">代表作</span></h3><div class="album-date">1990 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">以凡人视角写人生百态，同名主打成为他的个人标志之一。</p>
+      <div class="tracks"><span class="hi">凡人歌</span><span class="hi">鏗鏘玫瑰</span><span class="hi">我的未来不是梦</span><span class="hi">你说你要走</span><span>生命中的精灵</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19911200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>当爱已成往事 <span class="tag gold">电影金曲</span></h3><div class="album-date">1991 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">电影《霸王别姬》主题曲，与林忆莲合唱，成为华语电影音乐史上最经典的歌曲之一。</p>
+      <div class="tracks"><span class="hi">当爱已成往事</span><span class="hi">鬼迷心窍</span><span class="hi">明明白白我的心</span><span class="hi">爱如潮水</span><span class="hi">我用真心换你的情意</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19930400">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>女人花 <span class="tag">经典</span></h3><div class="album-date">1993 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">为梅艳芳创作的同名主打，以女性视角写尽繁华与孤独，成为华语经典。</p>
+      <div class="tracks"><span class="hi">女人花</span><span class="hi"></span><span class="hi">长夜漫漫</span><span class="hi">一生爱你千百回</span><span class="hi">亲密爱人</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19940800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>男人三十 <span class="tag">个人专辑</span></h3><div class="album-date">1994 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">以三十岁男性的视角书写人生与爱情，是李宗盛最具自传性的作品之一。</p>
+      <div class="tracks"><span class="hi">男人三十</span><span class="hi">有没有那么一首歌</span><span class="hi">回首来时路</span><span class="hi">让我忘记你</span><span class="hi">伤心的歌</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19990800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>有味 <span class="tag">创作集</span></h3><div class="album-date">1999 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">收录多首为其他歌手创作的经典重演绎，呈现创作者与歌者的双重身份。</p>
+      <div class="tracks"><span class="hi">鬼迷心窍</span><span class="hi">凡人歌</span><span class="hi">我是一只小小鸟</span><span class="hi">爱如潮水</span><span class="hi">一向年少的我</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="20071000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">07</span>理性与感性作品音乐会 <span class="tag alt">现场</span></h3><div class="album-date">2007 · 相信音乐 · 国语</div></div></div>
+      <p class="note">以“理性与感性”为主题的大型音乐会和专辑，重新编曲演绎经典。</p>
+      <div class="tracks"><span class="hi">山丘</span><span class="hi">当爱已成往事</span><span class="hi">爱如潮水</span><span class="hi">女人花</span><span class="hi">鬼迷心窍</span></div>
+    </div>
+
+    <div class="album" data-t="new" data-date="20130900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">08</span>山丘 <span class="tag gold">现象级</span></h3><div class="album-date">2013 · 相信音乐 · 国语</div></div></div>
+      <p class="note">睽违多年的代表作，以中年回望的口吻写出一代人的共鸣，获金曲奖年度歌曲。</p>
+      <div class="tracks"><span class="hi">山丘</span><span class="hi">给自己的歌</span><span class="hi">一个人</span><span class="hi">有没有那么一首歌</span><span class="hi">最后的温柔</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="20150100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">09</span>既然青春留不住 <span class="tag">巡演现场</span></h3><div class="album-date">2015 · 相信音乐 · 国语</div></div></div>
+      <p class="note">大型主题巡演现场实录，以谈话+演唱的形式与听众深度交流。</p>
+      <div class="tracks"><span class="hi">山丘</span><span class="hi">给自己的歌</span><span class="hi">凡人歌</span><span class="hi">当爱已成往事</span><span class="hi">爱如潮水</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1989</td><td><b><b>爱如潮水</b></b></td><td>为张信哲创作的招牌情歌，以“不问你为何流眼泪”的克制开场，定义华语都市情歌的深情范式。</td></tr><tr><td>1991</td><td><b><b>当爱已成往事</b></b></td><td>电影《霸王别姬》主题曲，与林忆莲合唱。以历史的沧桑衬个人的情感，成为华语电影音乐的巅峰之作。</td></tr><tr><td>1993</td><td><b><b>女人花</b></b></td><td>为梅艳芳创作，以花喻人写尽女性的繁华与孤独，是华语流行中最具女性意识的经典之一。</td></tr><tr><td>1991</td><td><b><b>鬼迷心窍</b></b></td><td>以口语化的表达写爱情的盲目与执着，成为李宗盛最具个人印记的作品之一。</td></tr><tr><td>2013</td><td><b><b>山丘</b></b></td><td>睽违多年的现象级作品。以中年的口吻回望人生，“越过山丘，才发现无人等候”成为一代人的情感注脚，获金曲奖年度歌曲。</td></tr><tr><td>1990</td><td><b><b>凡人歌</b></b></td><td>以平凡人的视角写生活，歌词质朴却直指人心，是李宗盛“人生叙事”的代表。</td></tr><tr><td>2010</td><td><b><b>给自己的歌</b></b></td><td>以自省的方式书写中年心境，获得金曲奖最佳作词与最佳作曲，是李宗盛创作生涯的自我总结。</td></tr><tr><td>1999</td><td><b><b>我是一只小小鸟</b></b></td><td>为赵传创作，以小人物的自嘲与坚持，成为华语励志歌曲的经典。</td></tr><tr><td>2000</td><td><b><b>勇气</b></b></td><td>为梁静茹创作，以温柔的方式鼓励人们面对爱情，成为千禧年最具治愈力的情歌之一。</td></tr><tr><td>1989</td><td><b><b>明明白白我的心</b></b></td><td>与陈淑桦合唱，以直白的对话形式写爱情，成为华语对唱歌曲的经典。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1990年代</th><td><b>幕后制作与小型演出</b><br><span class="sub">以制作人身份主导多张经典专辑，偶尔以歌手身份登台，作品音乐会形式初现。</span></td></tr><tr><th>2007</th><td><b>“理性与感性”作品音乐会</b><br><span class="sub">以大型音乐会重新编曲演绎经典作品，开创“创作人个唱”的新形态。</span></td></tr><tr><th>2010年代</th><td><b>“既然青春留不住”巡回演唱会</b><br><span class="sub">以谈话+演唱的形式，与听众分享创作故事与人生感悟，在两岸三地广受欢迎。</span></td></tr><tr><th>2020年代</th><td><b>持续巡演与音乐节目</b><br><span class="sub">参与《声生不息》等节目，并在大陆多地举办演唱会，持续与新一代听众对话。</span></td></tr></table></div></div>
+      <div class="card"><h3>近年重要舞台</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>2013</th><td>《山丘》获金曲奖年度歌曲，成为当年最具话题性的华语作品。</td></tr><tr><th>2015—2019</th><td>“既然青春留不住”巡演覆盖两岸三地多城。</td></tr><tr><th>2021—2024</th><td>参加《声生不息》等音乐节目，持续参与大型晚会与演唱会。</td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>影视与音乐：金曲背后的故事</h3><p>李宗盛的作品与电影缘分极深。《当爱已成往事》作为《霸王别姬》主题曲，随电影成为华语文化的共同记忆；他为多部电影创作主题曲，把个人的情感叙事与影像叙事完美结合。</p><p>他的音乐也频繁出现在讲述青春、爱情与成长的影视作品中，成为导演表达“时代情绪”的常用语言。</p></div><div class="card"><h3>综艺与 talks：创作人的公共表达</h3><p>李宗盛参与《我是歌手》《声生不息》等节目，也常在公开演讲中谈创作、人生与行业。他讲话时常带着中年人的自嘲与通透，与其歌词的气质高度一致。</p><p><div class="callout"><b>分析：</b>李宗盛的舞台魅力不在唱功，而在“真实”。他把人生的失败、困惑与和解都写进歌里，也讲进 talk 里——这种“把脆弱性变成共鸣”的能力，是他跨越世代的关键。</div></p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">他是金曲奖史上获作词、作曲、制作奖项最多的音乐人之一。</p><ul><li>多届金曲奖最佳作词人、最佳作曲人、最佳制作人奖</li><li>2010：《给自己的歌》获金曲奖最佳年度歌曲、最佳作词、最佳作曲</li><li>2013：《山丘》获金曲奖年度歌曲</li><li>多次获全球华语音乐榜中榜、MusicRadio 等两岸三地大奖</li><li>华语流行音乐界多项“最佳作词人”荣誉</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>1991：《当爱已成往事》获电影金曲相关荣誉</li><li>1993：《女人花》成为华语流行最经典的女性歌曲之一</li><li>2010年代：获多项“华语乐坛杰出贡献”荣誉</li><li>2020年代：作品持续入选各类“华语经典金曲”榜单</li></ul><p class="sub">他创作的经典被数代歌手翻唱，是华语流行“传唱度”的保证。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为创作者</b><p class="sub">他是华语流行最伟大的词曲作者之一。歌词口语化却直击人心，旋律叙事性强，善于把普通人的情感写成诗，定义了“李氏情歌”的独特气质。</p></div><div><b style="color:var(--accent)">作为制作人</b><p class="sub">作为金牌制作人，他为张艾嘉、林忆莲、辛晓琪、梁静茹等打造了无数经典，深刻影响了华语流行乐的创作方向与行业生态。</p></div><div><b style="color:var(--accent)">作为歌者</b><p class="sub">他的演唱不以技巧取胜，而是以“说话般的唱法”传递人生质感。《山丘》《给自己的歌》里那个略带沙哑的声音，是中年人最诚实的自白。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>幕后学习期（1980年代）</b><br><span class="sub">从民歌餐厅与制作助理起步，为多位歌手写歌制作，积累词曲与行业经验。</span></td></tr><tr><th style="width:92px">突破</th><td><b>金牌制作期（1989—1999）</b><br><span class="sub">《爱如潮水》《当爱已成往事》《女人花》等经典密集问世，定义华语都市情歌范式。</span></td></tr><tr><th style="width:92px">转型</th><td><b>人生叙事期（2000—2012）</b><br><span class="sub">减少产量，转向选秀评审与新生代培养，《给自己的歌》开启中年自省的创作阶段。</span></td></tr><tr><th style="width:92px">经典</th><td><b>回望与传承（2013—至今）</b><br><span class="sub">《山丘》引发全民共鸣，通过巡演与节目把创作经验传承给新一代听众。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>词曲创作能力在华语乐坛罕有其匹；作品直击普通人的情感，传唱度极高；作为制作人影响了一整代歌手；经典作品具备长期生命力。</p><p><b style="color:var(--gold)">W 短板：</b>嗓音条件普通，现场演唱更多依赖情感而非技巧；产量不高，专辑间隔较长；部分作品因过于口语化，在文学性上存在不同评价。</p><p><b style="color:var(--green)">O 机会：</b>综艺与音乐节目让他的“创作人 talk”被新一代听众发现；经典作品在短视频与 KTV 持续回潮；中年叙事的市场需求随听众年龄增长而扩大。</p><p><b style="color:var(--accent)">T 风险：</b>年龄增长带来体力与创作精力的自然下降；“教父”称谓可能遮蔽其作品的多样性；经典被过度怀旧消费的风险。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：他为何能写出“每个人的歌”</h3><p>李宗盛的伟大，在于他把“普通人”写进了流行歌。在他之前，华语情歌多是风花雪月或壮丽誓言；他写的是“我给你的一切，你我都明白”、是“越过高山才发现无人等候”、是“女人如花花似梦”。他的歌词像邻家大哥的倾诉，口语、直接、不修饰，却精准命中都市人在爱情、事业与中年危机里的真实处境。他证明流行歌不需要华丽的辞藻也能深刻——真理往往藏在最平常的话里。理解他，要理解他那种“把生活过成歌词”的能力。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>李宗盛是一位把普通人的一生写成歌的音乐人。</b>他的作品从《爱如潮水》的年轻痴情，到《当爱已成往事》的历史沧桑，再到《山丘》的中年回望，几乎覆盖了一个人从恋爱到衰老的全部情感阶段。他用最平凡的词语，写出了最深的共鸣。</p><p>如果以一个介绍人的身份给出最终判断：<b>他不是最会唱歌的人，却是华语流行乐里最懂“人心”的词曲作者</b>。当一个创作者能让不同年龄的听众在同一首歌里找到自己，他的价值早已超出奖项与销量。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科「李宗盛」及各作品词条、维基百科「李宗盛」、滚石唱片与相信音乐公开资料、金曲奖官方记录、Apple Music / Spotify / QQ音乐作品页、演唱会实录与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>李宗盛 JONATHAN LEE · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

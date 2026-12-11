@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G.E.M. 邓紫棋 G.E.M.｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"G.E.M.";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.49</div>
+    <h1>G.E.M. 邓紫棋<small>G.E.M. · 1991—</small></h1>
+    <p class="lead">90后华语创作女歌手的绝对领军人物，兼顾顶级唱功与流媒体统治力，邓紫棋以强大的现场与创作能力，成为新生代最具影响力的天后。</p>
+    <div class="meta"><span><b>出生</b> 1991.08.16 · 中国香港</span><span><b>出道</b> 2008</span><span><b>活跃</b> 2008 — 至今</span><span><b>身份</b> 歌手 / 词曲作者</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位歌手，是<span class="hl">G.E.M. 邓紫棋</span>。90后华语创作女歌手的绝对领军人物，兼顾顶级唱功与流媒体统治力，邓紫棋以强大的现场与创作能力，成为新生代最具影响力的天后。接下来的这份档案，我会从成长、作品、舞台与行业位置，完整地讲一遍他/她的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① 代表风格</h3><p class="sub">90后创作女歌手领军人物。</p></div><div class="card"><h3>② 行业位置</h3><p class="sub">顶级唱功与现场爆发力。</p></div><div class="card"><h3>③ 持续影响</h3><p class="sub">流媒体时代的统治力。</p></div></div>
+    <div class="stats"><div class="stat"><b>1991</b><span>出生</span></div><div class="stat"><b>2008</b><span>出道</span></div><div class="stat"><b>唱功</b><span>标签</span></div><div class="stat"><b>至今</b><span>活跃</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>邓紫棋</td><th>英文名</th><td>G.E.M.</td></tr><tr><th>出生</th><td>1991年8月16日，中国香港</td><th>职业</th><td>歌手、词曲作者</td></tr><tr><th>代表曲目</th><td>《泡沫》《光年之外》《倒数》《句号》《倒数》</td><th></th><td></td></tr><tr><th>圈内标签</th><td>“90后华语创作天后”。</td><th></th><td></td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：早年与入行</h2></div>
+    <div class="grid g2"><div class="card"><h3>早年与天赋</h3><p>邓紫棋出生于香港，自幼热爱音乐，少年时即展现创作与歌唱天赋。</p></div><div class="card"><h3>入行与成名</h3><p>2008年出道，2014年参加《我是歌手》爆红，成为90后最具影响力的创作女歌手。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">出道</div><h4>入行与积累</h4><p>邓紫棋出生于香港，自幼热爱音乐，少年时即展现创作与歌唱天赋。</p></div><div class="t-item"><div class="t-year">成名</div><h4>代表作问世</h4><p>2008年出道，2014年参加《我是歌手》爆红，成为90后最具影响力的创作女歌手。</p></div><div class="t-item"><div class="t-year">巅峰</div><h4>事业高峰</h4><p>经典作品密集推出，影响力达到高峰。</p></div><div class="t-item"><div class="t-year">近期</div><h4>沉淀与延续</h4><p>作品持续被传唱，影响跨越世代。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="album" data-date="20091000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>G.E.M. <span class="tag">出道作</span></h3><div class="album-date">2009 · 丰华唱片 · 国语</div></div></div>
+      <p class="note">首张专辑。</p>
+      <div class="tracks"><span class="hi">等一个他</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20121100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>Xposed <span class="tag">突破</span></h3><div class="album-date">2012 · 丰华唱片 · 国语</div></div></div>
+      <p class="note">收录《泡沫》。</p>
+      <div class="tracks"><span class="hi">泡沫</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20151200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>新的心跳 <span class="tag">经典</span></h3><div class="album-date">2015 · 索尼音乐 · 国语</div></div></div>
+      <p class="note">收录多首代表作。</p>
+      <div class="tracks"><span class="hi">新的心跳</span><span class="hi">倒数</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="20181200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>终点 <span class="tag">经典</span></h3><div class="album-date">2018 · 索尼音乐 · 国语</div></div></div>
+      <p class="note">收录《光年之外》。</p>
+      <div class="tracks"><span class="hi">光年之外</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>2012</td><td><b><b>泡沫</b></b></td><td>邓紫棋的代表作，以强大唱功引爆关注。</td></tr><tr><td>2016</td><td><b><b>光年之外</b></b></td><td>电影《太空旅客》主题曲，流媒体播放量惊人。</td></tr><tr><td>2015</td><td><b><b>倒数</b></b></td><td>以深情演绎成为代表作。</td></tr><tr><td>2019</td><td><b><b>句号</b></b></td><td>以创作与情感成为时代金曲。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>2008—2013</th><td><b>香港出道</b><br><span class="sub">以创作与唱功在香港立足。</span></td></tr><tr><th>2014</th><td><b>内地爆红</b><br><span class="sub">《我是歌手》后成为国民天后。</span></td></tr><tr><th>2015至今</th><td><b>创作与巡演</b><br><span class="sub">持续创作与大规模巡演，统治流媒体。</span></td></tr></table></div></div>
+      <div class="card"><h3>近年重要舞台</h3><div class="table-wrap" style="box-shadow:none"><table></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>艺术形象与跨界</h3><p>邓紫棋参加《我是歌手》后爆红，以强大现场唱功与创作能力，成为90后最具影响力的华语女歌手。</p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">按公开资料整理主要荣誉。</p><ul><li>两岸三地多项音乐大奖</li><li>流媒体平台多项纪录</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>创作与现场相关荣誉</li></ul><p class="sub"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为歌手</b><p class="sub">90后创作女歌手领军人物。</p></div><div><b style="color:var(--accent)">作为创作者</b><p class="sub">顶级唱功与现场爆发力。</p></div><div><b style="color:var(--accent)">作为公众人物</b><p class="sub">流媒体时代的统治力。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>入行积累期</b><br><span class="sub">早年打基础，逐步确立个人风格。</span></td></tr><tr><th style="width:92px">突破</th><td><b>成名高峰期</b><br><span class="sub">代表作问世，确立行业地位。</span></td></tr><tr><th style="width:92px">转型</th><td><b>深化拓展期</b><br><span class="sub">风格与视野进一步拓宽。</span></td></tr><tr><th style="width:92px">经典</th><td><b>沉淀传承期</b><br><span class="sub">作品经典化，影响新一代。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>唱功与现场爆发力顶级；创作能力突出；流媒体统治力强。</p><p><b style="color:var(--gold)">W 短板：</b>风格与形象偶有争议；高强度工作对状态有挑战。</p><p><b style="color:var(--green)">O 机会：</b>流媒体与短视频让作品传播力极强。</p><p><b style="color:var(--accent)">T 风险：</b>舆论环境与高强度巡演的挑战。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解</h3><p>邓紫棋的意义，在于她以唱功与创作的双重实力，成为90后华语女歌手的现象级代表。她是流媒体时代“天后”的新样本。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>G.E.M. 邓紫棋是一位具有鲜明个人印记的华语歌手。</b>其代表作与人生轨迹，共同构成一个时代的情感记录。</p><p>如果以一个介绍人的身份给出最终判断：<b>G.E.M. 邓紫棋的价值早已超出榜单与销量，成为许多人记忆的一部分</b>。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科、维基百科、唱片平台与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>G.E.M. 邓紫棋 G.E.M. · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

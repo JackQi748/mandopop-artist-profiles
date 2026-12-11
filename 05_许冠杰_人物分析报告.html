@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>许冠杰 SAMUEL HUI｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"SAMUEL";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.05</div>
+    <h1>许冠杰<small>SAMUEL HUI · 1948—</small></h1>
+    <p class="lead">他是香港乐坛的“开山祖师”。在粤语还被视为“不登大雅之堂”的年代，许冠杰用《无声行》《浪子心声》《半斤八两》把市井粤语写进流行歌，让粤语流行曲从茶餐厅走向主流电台，最终成为一种文化。这是一份关于“一种语言如何被一首歌改变”的档案。</p>
+    <div class="meta"><span><b>出生</b> 1948.09.06 · 中国香港</span><span><b>出道</b> 1960年代</span><span><b>活跃</b> 1960年代 — 1990年代</span><span><b>身份</b> 歌手 / 词曲作者 / 演员</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位歌手，是<span class="hl">许冠杰（Samuel Hui）</span>。如果只用一句话概括他：<b>他是现代粤语流行曲的鼻祖，是让粤语歌“登堂入室”的第一人</b>。在1970年代之前，香港乐坛的主流是英文歌和国语歌，粤语歌被视为“低俗”。许冠杰以《鬼马双星》《半斤八两》把香港人的日常生活、打工仔的心声写进歌里，用最地道的粤语唱出最广大的共鸣。从他开始，粤语流行曲才真正成为华语乐坛的一支主力。接下来的这份档案，我会完整地讲一遍他的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① 粤语歌的开创者</h3><p class="sub">在粤语歌不受重视的年代坚持创作，以市井语言和贴近生活的歌词，让粤语流行曲成为香港主流文化。</p></div><div class="card"><h3>② 鬼马与温情并存</h3><p class="sub">既有《半斤八两》的诙谐讽刺，也有《浪子心声》的深沉哲思，风格之广影响后世无数音乐人。</p></div><div class="card"><h3>③ 歌影双栖的传奇</h3><p class="sub">与兄弟许冠文、许冠英合作的“许氏喜剧”是香港电影黄金时代的代表，音乐与电影互相成就。</p></div></div>
+    <div class="stats"><div class="stat"><b>1948</b><span>出生年份</span></div><div class="stat"><b>1974</b><span>《鬼马双星》</span></div><div class="stat"><b>1976</b><span>《半斤八两》</span></div><div class="stat"><b>1992</b><span>正式退休</span></div><div class="stat"><b>粤语</b><span>开创流行曲</span></div><div class="stat"><b>歌神</b><span>尊称</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>许冠杰</td><th>英文名</th><td>Samuel Hui</td></tr><tr><th>昵称</th><td>阿Sam、歌神</td><th>出生</th><td>1948年9月6日，中国香港</td></tr><tr><th>籍贯</th><td>广东番禺</td><th>职业</th><td>歌手、词曲作者、演员</td></tr><tr><th>学历</th><td>香港大学</td><th>代表曲目</th><td>《浪子心声》《半斤八两》《无声行》《海阔天空》《天才白痴梦》《铁塔凌云》《双星情歌》</td></tr><tr><th>唱片公司</th><td>宝丽金</td><th>活跃地区</th><td>中国香港、东南亚</td></tr><tr><th>圈内标签</th><td colspan="3">“香港歌神”“粤语流行曲鼻祖”；被张学友等后辈尊为“歌神”称谓的源头。</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：从珠宝设计到舞台</h2></div>
+    <div class="grid g2"><div class="card"><h3>艺术家庭的熏陶</h3><p>许冠杰出生于香港一个普通家庭，家中四兄弟，他排行第四。兄长许冠文、许冠英后来都成为香港喜剧电影的代表人物。他早年就读香港大学，主修心理学，同时热爱音乐，自学吉他。</p><p>1960年代末，他开始在香港的夜总会演唱英文歌，并组建乐队，逐渐在当地音乐圈崭露头角。</p></div><div class="card"><h3>从英文歌到粤语歌</h3><p>1970年代初，许冠杰开始尝试用粤语填词演唱。当时香港主流乐坛以英文歌和国语歌为主，粤语歌被认为难登大雅之堂。他坚持创作贴近香港人生活的粤语歌曲，以鬼马诙谐的风格打破固有认知。</p><p>1974年发行的专辑《鬼马双星》大获成功，标志着粤语流行曲正式进入主流市场。此后他一发不可收拾，成为香港乐坛的开创性人物。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：开创一个时代</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1970—1973</div><h4>起步：从乐队到独唱</h4><p>在夜总会驻唱，组建乐队，尝试粤语创作，逐步积累创作与舞台经验。</p></div><div class="t-item"><div class="t-year">1974—1976</div><h4>开创：粤语歌的爆发</h4><p>《鬼马双星》《半斤八两》相继推出，以市井粤语和鬼马风格开创粤语流行曲新时代，《半斤八两》成为香港打工仔的集体心声。</p></div><div class="t-item"><div class="t-year">1977—1985</div><h4>巅峰：歌影双栖</h4><p>《浪子心声》《海阔天空》等经典问世；与兄长合作的许氏喜剧成为香港电影票房保证，音乐与电影双线达到巅峰。</p></div><div class="t-item"><div class="t-year">1986—1991</div><h4>升华：从歌神到退隐</h4><p>举办多场大型演唱会，被誉为“歌神”。1991年宣布退休，1992年举行告别演唱会，正式退出乐坛。</p></div><div class="t-item"><div class="t-year">身后</div><h4>深远的影响</h4><p>他开创的粤语流行曲传统，直接影响了张国荣、谭咏麟、张学友等后辈；2010年代后多次获颁“粤语流行曲贡献”荣誉。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="album" data-date="19741100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>鬼马双星 <span class="tag gold">开创之作</span></h3><div class="album-date">1974 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">奠定粤语流行曲主流地位的关键专辑，以诙谐语言写市井生活。</p>
+      <div class="tracks"><span class="hi">鬼马双星</span><span class="hi">双星情歌</span><span class="hi">sayonara</span><span class="hi">春梦</span><span class="hi">爱是谁</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19750800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>天才白痴梦 <span class="tag">经典</span></h3><div class="album-date">1975 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">同名主打以哲理式的歌词探讨人生，是许冠杰最具深度的作品之一。</p>
+      <div class="tracks"><span class="hi">天才白痴梦</span><span class="hi">青春梦里人</span><span class="hi">雨夜钢琴</span><span class="hi">为你歌唱</span><span class="hi">独坐咖啡室</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19761000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>半斤八两 <span class="tag gold">传世经典</span></h3><div class="album-date">1976 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">香港乐坛最具社会性的专辑之一，同名主打唱出打工仔的心声，成为时代金曲。</p>
+      <div class="tracks"><span class="hi">半斤八两</span><span class="hi">浪子心声</span><span class="hi">有酒今朝醉</span><span class="hi">打雀英雄传</span><span class="hi">梨涡浅笑</span><span class="hi">请不要自杀</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19771200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>财神到 <span class="tag">贺岁经典</span></h3><div class="album-date">1977 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">同名主打成为香港贺岁歌曲的经典，至今仍是农历新年的必播曲目。</p>
+      <div class="tracks"><span class="hi">财神到</span><span class="hi">恭喜你</span><span class="hi">我与你</span><span class="hi"></span><span class="hi">咪当我是傻</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19780800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>卖身契 <span class="tag">经典</span></h3><div class="album-date">1978 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">以黑色幽默写小人物的生存状态，同名主打成为他的代表作之一。</p>
+      <div class="tracks"><span class="hi">卖身契</span><span class="hi">世事如此</span><span class="hi">我心已碎</span><span class="hi">父母颂</span><span class="hi">笑一笑</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19790800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>情歌 <span class="tag">抒情</span></h3><div class="album-date">1979 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">以抒情的慢板为主，展现许冠杰温情的一面。</p>
+      <div class="tracks"><span class="hi">浪子心声</span><span class="hi">海阔天空</span><span class="hi">夜半轻私语</span><span class="hi">哪叱</span><span class="hi">回忆</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19810800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">07</span>摩登保镖 <span class="tag alt">电影原声</span></h3><div class="album-date">1981 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">与许氏电影同名，音乐与电影互相成就，成为香港流行文化的经典组合。</p>
+      <div class="tracks"><span class="hi">摩登保镖</span><span class="hi">脚印</span><span class="hi">快乐</span><span class="hi">我的心思</span><span class="hi">沉默是金</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19850800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">08</span>最紧要好玩 <span class="tag">经典</span></h3><div class="album-date">1985 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">同名主打以乐观豁达的态度成为许冠杰后期的代表作。</p>
+      <div class="tracks"><span class="hi">最紧要好玩</span><span class="hi">心里燃烧</span><span class="hi">爱在别离时</span><span class="hi">不平坦</span><span class="hi">潮流兴</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19920900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">09</span>告别演唱会 <span class="tag best">现场</span></h3><div class="album-date">1992 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">退休前的告别演唱会现场实录，为他的舞台生涯画上句号。</p>
+      <div class="tracks"><span class="hi">浪子心声</span><span class="hi">半斤八两</span><span class="hi">海阔天空</span><span class="hi">天才白痴梦</span><span class="hi">双星情歌</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1976</td><td><b><b>半斤八两</b></b></td><td>香港打工仔的集体心声。以诙谐直白的语言写职场的荒诞与无奈，成为粤语流行曲最具社会性的经典。</td></tr><tr><td>1976</td><td><b><b>浪子心声</b></b></td><td>许冠杰最具哲思的作品。以“命里有时终须有”的豁达，写出中国人对命运的坦然，传唱数十年不衰。</td></tr><tr><td>1978</td><td><b><b>海阔天空</b></b></td><td>同名曲目以开阔的意境与励志的歌词，成为香港流行乐中最具气度的作品之一（与Beyond同名曲不同）。</td></tr><tr><td>1974</td><td><b><b>鬼马双星</b></b></td><td>奠定粤语流行曲地位的开篇之作。以诙谐的市井语言，让粤语歌第一次真正进入主流。</td></tr><tr><td>1975</td><td><b><b>天才白痴梦</b></b></td><td>以哲理式的歌词写人生的糊涂与清醒，是许冠杰最具文学性的作品。</td></tr><tr><td>1977</td><td><b><b>财神到</b></b></td><td>香港贺岁歌曲的标杆，每逢农历新年必播，成为几代香港人的节日记忆。</td></tr><tr><td>1978</td><td><b><b>梨涡浅笑</b></b></td><td>柔美抒情的代表作，以古典意象写爱情，展现许冠杰细腻的一面。</td></tr><tr><td>1985</td><td><b><b>最紧要好玩</b></b></td><td>以豁达乐观的态度面对人生，成为他后期的精神宣言。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1970年代</th><td><b>夜总会驻唱</b><br><span class="sub">早期在香港夜总会演唱英文歌，积累舞台经验与人气。</span></td></tr><tr><th>1980年代</th><td><b>大型个唱</b><br><span class="sub">举办多场大型个人演唱会，以“歌神”之姿成为香港现场演出的标杆。</span></td></tr><tr><th>1992</th><td><b>告别演唱会</b><br><span class="sub">举行退休告别演唱会，正式退出乐坛，成为香港乐坛的历史性时刻。</span></td></tr></table></div></div>
+      <div class="card"><h3>荣誉与身后影响</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1990年代</th><td>退休后鲜少公开演出，但作品持续被翻唱与传播。</td></tr><tr><th>2010年代</th><td>获香港乐坛多项“终身成就”与“粤语流行曲贡献”荣誉。</td></tr><tr><th>2020年代</th><td>作品在流媒体与短视频平台持续回潮，影响新一代听众。</td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>许氏喜剧：音乐与电影的互相成就</h3><p>许冠杰与兄长许冠文、许冠英合作的“许氏喜剧”是香港电影黄金时代的代表。《鬼马双星》《半斤八两》《摩登保镖》等电影既是票房冠军，其主题曲也成为传世金曲。</p><p>这种“歌影一体”的模式，让他的音乐与电影形象互相强化，成为香港流行文化最具辨识度的符号之一。</p></div><div class="card"><h3>文化意义：粤语流行曲的奠基</h3><p>许冠杰的意义远超音乐本身。他让粤语——一种当时被视为“市井”的语言——成为流行文化的载体，改变了香港乐坛的语言版图。</p><p><div class="callout"><b>分析：</b>在许冠杰之前，香港流行乐是英文歌与国语歌的天下；在他之后，粤语歌成为主流。他不仅是一位歌手，更是一种文化身份的建构者。</div></p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">他的真正“奖项”，是开创了一整个粤语流行曲时代。</p><ul><li>粤语流行曲多项销量与奖项荣誉</li><li>香港乐坛“歌神”尊称的源头</li><li>2010年代：获多项“粤语流行曲终身成就”荣誉</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>许氏喜剧多部电影成为香港票房冠军</li><li>2010年代：香港电影金像奖等多次致敬</li></ul><p class="sub">歌影双栖的成就，使他成为香港流行文化的标志性人物。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为歌手</b><p class="sub">他以自然的唱腔、地道的粤语咬字和极强的亲和力，唱出香港人的日常心声。他的声音不追求炫技，而追求“共鸣”。</p></div><div><b style="color:var(--accent)">作为创作者</b><p class="sub">他把市井语言、打工仔心声、人生哲理写进流行歌，极大拓展了粤语歌词的表现力与题材边界。</p></div><div><b style="color:var(--accent)">作为文化奠基者</b><p class="sub">他让粤语流行曲从边缘走向主流，改变了香港乐坛的语言版图，是华语流行史上不可忽视的开创者。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>驻唱与探索期（1970—1973）</b><br><span class="sub">在夜总会演唱英文歌，尝试粤语创作，积累经验。</span></td></tr><tr><th style="width:92px">开创</th><td><b>粤语歌爆发期（1974—1976）</b><br><span class="sub">《鬼马双星》《半斤八两》开创粤语流行曲新时代。</span></td></tr><tr><th style="width:92px">巅峰</th><td><b>歌影双栖期（1977—1985）</b><br><span class="sub">音乐与电影双线达到巅峰，成为香港流行文化的代表。</span></td></tr><tr><th style="width:92px">退隐</th><td><b>告别与传承（1986—至今）</b><br><span class="sub">1992年退休，作品持续影响后辈，成为粤语流行曲的精神源头。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>开创粤语流行曲的历史地位无可替代；作品贴近生活、传唱度极高；歌影双栖，跨界影响力巨大。</p><p><b style="color:var(--gold)">W 短板：</b>1990年代即退休，作品总量与活跃年限有限；部分作品的市井风格在特定语境下被认为“通俗”。</p><p><b style="color:var(--green)">O 机会：</b>粤语文化在粤港澳大湾区的政策与文旅红利下持续回潮；经典作品在短视频平台焕发新生。</p><p><b style="color:var(--accent)">T 风险：</b>年轻一代与粤语文化的距离可能扩大；经典被过度怀旧消费的风险。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：他改变了什么</h3><p>许冠杰的伟大，在于他改变了香港流行乐的“语言”。在他之前，粤语歌被视为不登大雅之堂；他证明粤语不仅能唱，还能唱出最广阔的人生百态——从打工仔的辛酸到哲人的豁达。他开创的这条路，后来被谭咏麟、张国荣、张学友等一代代歌手走成了康庄大道。理解他，要理解他是“粤语流行曲”这件事本身的起点。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>许冠杰是一位用粤语改写香港流行文化的开创者。</b>他的《半斤八两》《浪子心声》不仅是一首首歌，更是一代香港人生活态度与集体记忆的载体。</p><p>如果以一个介绍人的身份给出最终判断：<b>他不是作品最多的歌手，却是华语流行史上最重要的“语言开创者”之一</b>。当一种语言因为一个人的歌而成为文化，他的价值早已超越音乐本身。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科「许冠杰」及各专辑词条、维基百科「许冠杰」、宝丽金唱片目录、香港乐坛公开资料与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>许冠杰 SAMUEL HUI · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

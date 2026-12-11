@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>邓丽君 TERESA TENG｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"TERESA";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.01</div>
+    <h1>邓丽君<small>TERESA TENG · 1953—1995</small></h1>
+    <p class="lead">她不是华语流行乐的“一位”歌手，而是华语流行乐本身的一种语法。从《月亮代表我的心》到《甜蜜蜜》，她用气声、颤音与近乎完美的音准，定义了此后半个世纪华语女声的审美基准；她的歌声越过海峡、越过语言，成为几代华人共同的情感母语。这是一份关于“声音如何成为一个文化符号”的档案。</p>
+    <div class="meta"><span><b>出生</b> 1953.01.29 · 中国台湾云林</span><span><b>出道</b> 1967</span><span><b>活跃</b> 1967 — 1995</span><span><b>身份</b> 歌手 / 演员</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位歌手，是<span class="hl">邓丽君（Teresa Teng）</span>。如果只用一句话概括她：<b>她是华语流行音乐的第一个“全球性”符号，是把一首歌变成一代人集体记忆的人</b>。她13岁登台，20岁红遍东南亚，30岁左右让《月亮代表我的心》成为华语世界传唱度最高的旋律之一。她从未停止学习——学日语、学英语、学美声，把民歌、演歌、流行与古典的唱法熔于一炉。1995年她因气喘突发在泰国清迈离世，年仅42岁，但此后三十年，她的歌从未真正离开过。接下来的这份档案，我会从她的成长、作品、舞台与行业位置，完整地讲一遍她的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① 天赋型嗓音</h3><p class="sub">13岁灌录第一张唱片，15岁在台北歌厅驻唱。天生音色甜美、音准极稳，气声与颤音的运用在当时华语歌坛几乎没有对手。</p></div><div class="card"><h3>② 跨越语言的国民度</h3><p class="sub">以国语、粤语、闽南语、日语、英语多语种演唱，作品覆盖中国大陆、中国香港、中国台湾、日本与东南亚，是华语歌手国际化程度的第一人。</p></div><div class="card"><h3>③ 身后的持续影响</h3><p class="sub">至今仍是翻唱次数最多、KTV点唱率最高的华语歌手之一；2010年后多国发行纪念邮票与数字修复版，影响跨越三代听众。</p></div></div>
+    <div class="stats"><div class="stat"><b>1953</b><span>出生年份</span></div><div class="stat"><b>1967</b><span>正式出道</span></div><div class="stat"><b>1000+</b><span>录制歌曲</span></div><div class="stat"><b>1987</b><span>日本唱片大奖</span></div><div class="stat"><b>42</b><span>享年</span></div><div class="stat"><b>1995</b><span>辞世年份</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>邓丽筠</td><th>英文名</th><td>Teresa Teng</td></tr><tr><th>昵称</th><td>小邓、丽君</td><th>出生</th><td>1953年1月29日，中国台湾云林县褒忠乡</td></tr><tr><th>籍贯</th><td>河北大名（祖籍）</td><th>星座 / 血型</th><td>水瓶座 / O 型</td></tr><tr><th>身高</th><td>约 167 cm</td><th>语言</th><td>国语、粤语、闽南语、日语、英语</td></tr><tr><th>学历</th><td>台北美国学校 / 香港中文大学（进修）</td><th>职业</th><td>歌手、演员</td></tr><tr><th>出道作品</th><td>《凤阳花鼓》（1967，宇宙唱片）</td><th>代表曲目</th><td>《月亮代表我的心》《甜蜜蜜》《小城故事》《我只在乎你》《何日君再来》《漫步人生路》《千言万语》《南海姑娘》</td></tr><tr><th>唱片公司</th><td>宇宙唱片 → 丽风唱片 → 宝丽金（香港/日本）→ 金牛宫（日本）</td><th>活跃地区</th><td>中国台湾、中国香港、日本、东南亚、北美</td></tr><tr><th>圈内标签</th><td colspan="3">“华语乐坛永恒的月亮”；亦被日本乐界称为“台湾的歌姫”。</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：从云林田埂到台北歌厅</h2></div>
+    <div class="grid g2"><div class="card"><h3>军人家庭与歌唱天赋</h3><p>邓丽君出生于中国台湾云林县褒忠乡，祖籍河北大名。父亲邓枢是退役军官，母亲赵素桂持家有方，家中四个孩子，她排行第三。她自幼显露歌唱天赋，小学时即在学校的歌唱比赛中获奖。</p><p>1964年，11岁的她参加中华广播公司举办的“黄梅调歌曲比赛”，以《访英台》获奖，开始在本地广播界崭露头角。</p></div><div class="card"><h3>13岁灌唱片，15岁跑歌厅</h3><p>1967年，14岁的邓丽君灌录首张个人专辑《凤阳花鼓》，由宇宙唱片发行，从此正式步入歌坛。为补贴家用，她初中毕业后放弃升学，在台北的歌厅驻唱，一唱就是数年。</p><p>这段驻唱生涯磨出了她极强的现场功力与曲目储备量——民歌、黄梅调、流行歌、日语演歌样样能唱，也为她日后“什么风格都能唱出邓丽君味道”打下基础。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：四个阶段，一条不断向上的曲线</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1967—1972</div><h4>台湾时期：少女歌手的诞生</h4><p>加盟宇宙唱片与丽风唱片，发行《邓丽君之歌》系列；以《我怎能离开你》《千言万语》打开知名度。1972年赴香港发展，参加丽的电视台节目，开始拓展粤语与东南亚市场。</p></div><div class="t-item"><div class="t-year">1973—1979</div><h4>香港与东南亚时期：走向华语世界</h4><p>以《漫步人生路》《香港之夜》等粤语金曲打开香港市场；1977年《月亮代表我的心》经她翻唱后成为传世经典。1979年发行《甜蜜蜜》，同名电影1986年以她的歌声为名，成为时代记忆。此阶段她完成从“台湾歌手”到“华语天后”的跃升。</p></div><div class="t-item"><div class="t-year">1980—1992</div><h4>日本时期：国际化的巅峰</h4><p>1980年赴日本发展，加盟金牛宫唱片。1984年以《つぐない》（《偿还》）获日本唱片大奖“金奖”，1985年《愛人》再获大奖，1986年《時の流れに身をまかせ》（《任时光从身边流逝》）三度获奖，创下外国歌手在日本乐坛的纪录。同期《我只在乎你》（1987）成为华语经典。</p></div><div class="t-item"><div class="t-year">1993—1995</div><h4>最后岁月：从舞台到永恒</h4><p>1993年发行最后一张国语专辑《水莲》；1994年参加香港“公益金”义演。1995年5月8日因气喘病发在泰国清迈去世，享年42岁。她的离世引发华语世界大规模悼念，此后作品持续再版与数字修复。</p></div><div class="t-item"><div class="t-year">身后</div><h4>三十年不褪色的声音</h4><p>2000年后，《月亮代表我的心》在多次华人社区票选中位列“最经典华语歌曲”首位；2010年代起，多国发行纪念邮票、数字专辑与全息演唱会；2020年代，AI修复的影像与录音让新一代听众重新认识她。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="album" data-date="19670600">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>凤阳花鼓 <span class="tag">首张专辑</span></h3><div class="album-date">1967 · 宇宙唱片 · 国语</div></div></div>
+      <p class="note">出道作。14岁的她以清亮的童声演绎民歌与黄梅调，奠定“甜美”基调。</p>
+      <div class="tracks"><span class="hi">凤阳花鼓</span><span class="hi">访英台</span><span>茉莉花</span><span>郊道</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19680000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>邓丽君之歌 <span class="tag">系列</span></h3><div class="album-date">1968 · 宇宙唱片 · 国语</div></div></div>
+      <p class="note">早期“邓丽君之歌”系列发行密集，涵盖民歌、老歌与流行改编，累计灌录数百首曲目。</p>
+      <div class="tracks"><span class="hi">月亮在哪里</span><span class="hi">高山青</span><span class="hi">美酒加咖啡</span><span>柠檬树</span><span>情人的眼泪</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19710400">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>千言万语 <span class="tag">代表作</span></h3><div class="album-date">1971 · 丽风唱片 · 国语</div></div></div>
+      <p class="note">同名主打成为她的早期代表作之一，词曲深情，奠定“邓氏情歌”雏形。</p>
+      <div class="tracks"><span class="hi">千言万语</span><span class="hi">我怎能离开你</span><span class="hi">Yesterday Once More</span><span>往事只能回味</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19770400">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>月亮代表我的心 <span class="tag gold">传世名曲</span></h3><div class="album-date">1977 · 宝丽金 · 国语</div></div></div>
+      <p class="note">收录华语世界传唱度最高的旋律之一。1977年版本经她演绎后，成为跨越海峡、跨越世代的“华语第一情歌”。</p>
+      <div class="tracks"><span class="hi">月亮代表我的心</span><span class="hi">小城故事</span><span class="hi">夜来香</span><span class="hi">路边的野花不要采</span><span>千言万语</span><span>我和你</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19780000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>漫步人生路 <span class="tag">粤语经典</span></h3><div class="album-date">1978 · 宝丽金 · 粤语</div></div></div>
+      <p class="note">以粤语演绎中板轻快曲目，同名主打成为香港乐坛传世金曲，也是她粤语作品的代表。</p>
+      <div class="tracks"><span class="hi">漫步人生路</span><span class="hi">香港之夜</span><span>小城故事</span><span>广东好姑娘</span><span>雪中莲</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19790900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>甜蜜蜜 <span class="tag">经典</span></h3><div class="album-date">1979 · 宝丽金 · 国语</div></div></div>
+      <p class="note">同名主打在1986年成为电影《甜蜜蜜》的片名与灵魂，她的声音由此嵌入一代人的爱情记忆。</p>
+      <div class="tracks"><span class="hi">甜蜜蜜</span><span class="hi">你在我梦里</span><span>月亮代表我的心</span><span>又见炊烟</span><span>原乡人</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19840200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">07</span>つぐない（偿还） <span class="tag alt">日本突破</span></h3><div class="album-date">1984 · 金牛宫 · 日语</div></div></div>
+      <p class="note">赴日发展后的关键专辑，同名曲获日本唱片大奖金奖，让日本乐坛第一次真正接纳一位外国女歌手。</p>
+      <div class="tracks"><span class="hi">つぐない</span><span class="hi">空港</span><span>别れの予感</span><span>爱人</span><span>夜のフェリーボート</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19850200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">08</span>愛人 <span class="tag alt">日本大奖</span></h3><div class="album-date">1985 · 金牛宫 · 日语</div></div></div>
+      <p class="note">同名主打再获日本唱片大奖，奠定她在日本“演歌与流行之间”的独特位置。</p>
+      <div class="tracks"><span class="hi">愛人</span><span class="hi">時の流れに身をまかせ</span><span>つぐない</span><span>北の旅人</span><span>恋人たちの神话</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19860200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">09</span>時の流れに身をまかせ <span class="tag alt">日本三连冠</span></h3><div class="album-date">1986 · 金牛宫 · 日语</div></div></div>
+      <p class="note">第三度夺得日本唱片大奖，创下外国歌手在日本的最优纪录。</p>
+      <div class="tracks"><span class="hi">時の流れに身をまかせ</span><span class="hi">別れの予感</span><span>爱し足りない</span><span>沈阳の夜</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19870400">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">10</span>我只在乎你 <span class="tag gold">国语经典</span></h3><div class="album-date">1987 · 宝丽金 · 国语</div></div></div>
+      <p class="note">华语乐坛最具代表性的情歌之一。日语原曲《時の流れに身をまかせ》，中文填词后传唱度更胜原版。</p>
+      <div class="tracks"><span class="hi">我只在乎你</span><span class="hi">酒醉的探戈</span><span class="hi">心路过黄昏</span><span>假如我是真的</span><span>Non Stop Dancing</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19880600">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">11</span>北京夜总会 <span class="tag">现场</span></h3><div class="album-date">1988 · 宝丽金 · 国语</div></div></div>
+      <p class="note">录制于北京的现场专辑，展现她面对内地观众的舞台掌控力。</p>
+      <div class="tracks"><span class="hi">月亮代表我的心</span><span class="hi">甜蜜蜜</span><span class="hi">小城故事</span><span>我只在乎你</span><span>南海姑娘</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19930500">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">12</span>水莲 <span class="tag">最后专辑</span></h3><div class="album-date">1993 · 宝丽金 · 国语</div></div></div>
+      <p class="note">生前最后一张国语专辑，风格回到温婉抒情，被视为她给自己职业生涯的温柔收束。</p>
+      <div class="tracks"><span class="hi">水莲</span><span class="hi">清平调</span><span class="hi">梦</span><span>oha yo</span><span>不了情</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1977</td><td><b><b>月亮代表我的心</b></b></td><td>经她翻唱后成为华语世界传唱度最高的旋律之一。刘文正原唱版本流传有限，邓丽君版以气声与颤音赋予其“不可替代”的质感，成为跨越海峡的共同语言。</td></tr><tr><td>1979</td><td><b><b>甜蜜蜜</b></b></td><td>轻快的三拍子与甜美声线，成为她最具代表性的“快乐”符号。1986年同名电影以她的歌声贯穿全片，使这首歌成为一代人的爱情注脚。</td></tr><tr><td>1979</td><td><b><b>小城故事</b></b></td><td>以温润的叙事唱腔描绘小镇风情，是她“民歌改编”路线的代表，也是华语流行中“乡愁美学”的经典样本。</td></tr><tr><td>1984</td><td><b><b>つぐない（偿还）</b></b></td><td>赴日发展的决定性作品，获日本唱片大奖金奖。她以近乎完美的日语发音与演歌式颤音，打破日本乐坛对外国歌手的固有认知。</td></tr><tr><td>1986</td><td><b><b>時の流れに身をまかせ</b></b></td><td>第三度斩获日本唱片大奖，创下外国歌手纪录。旋律后来被改编为国语《我只在乎你》，成为她传唱度最高的双语作品。</td></tr><tr><td>1987</td><td><b><b>我只在乎你</b></b></td><td>华语情歌的“终极范式”之一。数据在2020年代仍稳居KTV点唱与流媒体翻唱前列，证明其跨代生命力。</td></tr><tr><td>1978</td><td><b><b>漫步人生路</b></b></td><td>粤语代表作。中板的节奏与“自信、从容”的歌词，成为她在香港地区最具辨识度的舞台曲目之一。</td></tr><tr><td>1971</td><td><b><b>千言万语</b></b></td><td>早期代表作，奠定“邓氏情歌”的情绪基调——温柔、克制、余韵悠长，影响了此后数代华语女歌手。</td></tr><tr><td>1983</td><td><b><b>何日君再来</b></b></td><td>经典老歌的新演绎。她在保留原曲韵味的同时注入更细腻的动态控制，成为“老歌新唱”的教科书。</td></tr><tr><td>1979</td><td><b><b>南海姑娘</b></b></td><td>早期民谣小品，以轻快节奏与清亮音色呈现少女情态，是她“甜美时期”最具画面感的作品。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1967—1970</th><td><b>台北歌厅驻唱</b><br><span class="sub">初中毕业后在台北歌厅驻唱，每晚多场演出，磨出极强的现场稳定性与曲目储备。</span></td></tr><tr><th>1980—1995</th><td><b>日本“金牛宫”时期</b><br><span class="sub">每年参加日本各类大型音乐节目与唱片大奖颁奖礼，三度获日本唱片大奖，是外国歌手在日本的标志性存在。</span></td></tr><tr><th>1983.12</th><td><b>香港伊利沙伯体育馆演唱会</b><br><span class="sub">香港地区重要个唱之一，国语、粤语、日语曲目同台呈现，展现多语种通吃的舞台能力。</span></td></tr><tr><th>1987—1994</th><td><b>海外巡演与义演</b><br><span class="sub">在北美、东南亚多地举行演唱会；多次参加香港“公益金”等慈善义演，舞台生涯延续至生命最后阶段。</span></td></tr></table></div></div>
+      <div class="card"><h3>经典舞台与身后纪念</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1984—1986</th><td>连续三年登上日本唱片大奖颁奖礼，成为日本乐坛史上极少数三度获奖的外国歌手。</td></tr><tr><th>1995.05</th><td>气喘病发逝于泰国清迈，全球华语媒体大规模报道，香港、台湾、日本多地举行悼念活动。</td></tr><tr><th>2010年代</th><td>数字修复版发行、纪念专辑与全息影像演出陆续推出，让她的“舞台”以新技术形式延续。</td></tr><tr><th>2020年代</th><td>AI 修复影像与录音让新一代听众重新接触她；《甜蜜蜜》等经典在流媒体平台点播量持续增长。</td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>电影：歌唱之外的银幕形象</h3><p>邓丽君的银幕作品数量不多，但都与她的“甜美”形象互为表里。1970年代起参演《晶晶》《海韵》等电影，多以歌手身份客串或主演，歌声成为电影叙事的核心元素。</p><p>1986年电影《甜蜜蜜》以她的同名歌曲为片名与精神线索，虽非她主演，但她的声音成为这部经典爱情片的“第二主角”，也让她的音乐在电影语境中获得新的生命。</p></div><div class="card"><h3>综艺与电视：最早的“媒体歌手”</h3><p>从1960年代参加广播歌唱比赛起步，她几乎经历了华语电视媒介发展的每一个阶段——从台视、丽的电视到日本 NHK 红的白歌合战，她是最早一批真正懂得电视语言并善用它的华语歌手。</p><p><div class="callout"><b>分析：</b>邓丽君的“国民度”不仅来自唱片销量，更来自她跨越媒介的能力。广播、电视、电影、现场、唱片——她把每一个渠道都变成了传播歌声的入口，这是后来许多歌手难以复制的“全媒介时代”红利。</div></p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">她的奖项跨越台湾、香港、日本三地，尤以日本唱片大奖三连冠最具标志性。</p><ul><li>1984：日本唱片大奖金奖（《つぐない》）</li><li>1985：日本唱片大奖金奖（《愛人》）</li><li>1986：日本唱片大奖金奖（《時の流れに身をまかせ》），创外国歌手纪录</li><li>日本唱片大奖“特别功劳奖”、有线音乐优秀歌手奖等多项荣誉</li><li>华语世界多项“世纪金曲”“最经典华语歌曲”票选首位（《月亮代表我的心》）</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>1964：中华广播公司“黄梅调歌曲比赛”获奖，12岁前即崭露头角</li><li>1967：以《凤阳花鼓》正式出道，被称为“天才少女歌手”</li><li>1995：香港、台湾、日本多地举行悼念活动，获媒体“华语乐坛永恒天后”称谓</li><li>2010年代起：多国发行纪念邮票、纪念币与数字修复版，列入华语流行音乐名人堂</li></ul><p class="sub">身后荣誉的持续授予，本身就是她文化地位的一种量化证明。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为歌手</b><p class="sub">她以“技术隐形”的方式演绎——气声、颤音、音准、换气都精准到几乎看不见技巧。这种“让人只听见情绪、听不见炫技”的能力，是华语女声的最高标准之一。</p></div><div><b style="color:var(--accent)">作为文化符号</b><p class="sub">她的歌声承载了华人世界在20世纪后半叶的集体情感——乡愁、爱情、温柔、体面。她在两岸三地同时被接受，是极少见的“超政治”文化共识。</p></div><div><b style="color:var(--accent)">作为跨文化者</b><p class="sub">她主动学习日语、英语与各地民歌，把华语唱法带进日本演歌体系，再把演歌的颤音带回华语。她是华语歌手“国际化”最早的完整样本。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>少女歌手期（1967—1972）</b><br><span class="sub">歌厅驻唱与大量灌录，形成甜美声线与惊人曲目量。以民歌与黄梅调为起点，快速积累现场与录音经验。</span></td></tr><tr><th style="width:92px">突破</th><td><b>华语天后期（1973—1979）</b><br><span class="sub">转战香港与东南亚，以《月亮代表我的心》《甜蜜蜜》《小城故事》完成从台湾歌手到华语天后的跃升。</span></td></tr><tr><th style="width:92px">巅峰</th><td><b>日本国际化期（1980—1992）</b><br><span class="sub">三夺日本唱片大奖，成为外国歌手在日本的标杆；《我只在乎你》把国际经验反哺华语作品。</span></td></tr><tr><th style="width:92px">永恒</th><td><b>身后经典期（1995—至今）</b><br><span class="sub">42岁骤逝后，作品持续再版、修复、翻唱，从唱片时代的歌手转化为流媒体时代的“常青 IP”。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>近乎完美的音准与气声控制；跨国语、粤语、日语、英语的多语种能力；作品情感普适，跨代、跨地域传唱；华语世界罕见的“共识型”文化地位。</p><p><b style="color:var(--gold)">W 短板：</b>英年早逝使创作生涯中断在42岁；早期作品以翻唱与改编为主，原创比例偏低；影视与综艺曝光相对有限，形象更多依赖歌声而非多媒介人格。</p><p><b style="color:var(--green)">O 机会：</b>数字修复与 AI 技术让经典以新形态传播；流媒体与短视频让《月亮代表我的心》等持续“回潮”；华语流行对“黄金时代”的怀旧需求长期存在。</p><p><b style="color:var(--accent)">T 风险：</b>经典被过度商业化使用可能稀释质感；AI 复原与“虚拟邓丽君”涉及伦理与版权争议；年轻听众与经典曲目之间的情感距离随时间扩大。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：她为什么“不可替代”</h3><p>邓丽君的独特之处，不在于她唱了多少歌、卖了多少唱片，而在于她把一种“温柔而体面”的情绪变成了华语世界的通用语言。她的气声唱法在当时是技术上的革新——把麦克风当作耳边低语的对象，而不是舞台扩音的工具；她的颤音幅度极小、位置极准，哀而不伤。这种克制，恰好对应了华语社会在20世纪后半叶对“优雅现代性”的想象。理解她，不能只从“甜美”入手——那是她的表象；她的内核，是极其专业的控制力与极其普世的情感表达之间的完美平衡。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>邓丽君是一位把“演唱”本身变成文化的歌手。</b>她的一生只有42年，却留下了超过千首 recordings 和一套至今仍在被使用的审美标准——什么样的声音算“甜”，什么样的颤音算“高级”，什么样的情歌算“入心”，很大程度上是她定义的。</p><p>如果以一个介绍人的身份给出最终判断：<b>她不是华语流行乐里最有故事的人，却是华语流行乐里最不需要故事的人</b>。只要旋律响起，那个声音本身就足以唤起一整个时代的记忆。当一个歌手的作品能在她离世三十年后依然被不同世代的人自发传唱，她的价值早已超出排行榜与销量。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科「邓丽君」及各专辑词条、维基百科「邓丽君」「Teresa Teng」、日本唱片大奖公开资料、宝丽金与金牛宫唱片目录、Apple Music / Spotify / KKBOX 邓丽君作品页、纪念展览与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>邓丽君 TERESA TENG · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

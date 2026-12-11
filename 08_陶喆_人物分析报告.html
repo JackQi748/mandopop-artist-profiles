@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陶喆 DAVID TAO｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"DAVID";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.08</div>
+    <h1>陶喆<small>DAVID TAO · 1969—</small></h1>
+    <p class="lead">他是华语 R&amp;B 的教父。在1990年代末的华语乐坛，陶喆用《爱，很简单》《今天你要嫁给我》把美式节奏布鲁斯、爵士与灵魂乐系统地引入主流，让华语流行第一次拥有了纯正的“黑人音乐”血统。这是一份关于“一种音乐类型如何被移植并生根”的档案。</p>
+    <div class="meta"><span><b>出生</b> 1969.07.11 · 中国香港</span><span><b>出道</b> 1997</span><span><b>活跃</b> 1997 — 至今</span><span><b>身份</b> 歌手 / 词曲作者 / 制作人</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位歌手，是<span class="hl">陶喆（David Tao）</span>。如果只用一句话概括他：<b>他是华语 R&amp;B 的教父，把美式节奏布鲁斯系统地引入华语主流唱片工业</b>。1997年，一张同名专辑《陶喆》让华语乐坛听到了从未有过的和声与转音；《爱，很简单》《找自己》《今天你要嫁给我》成为一代人的青春金曲。接下来的这份档案，我会完整地讲一遍他的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① R&amp;B 的系统引入</h3><p class="sub">受过正规西方音乐训练，把 R&amp;B、灵魂乐、爵士的和声与转音系统引入华语流行。</p></div><div class="card"><h3>② 创作与制作的全面性</h3><p class="sub">词曲、编曲、制作一手包办，是华语乐坛最早一批真正意义上的“创作型制作人”。</p></div><div class="card"><h3>③ 影响一代音乐人</h3><p class="sub">他的音乐启蒙了周杰伦、林俊杰等后辈，被视为华语 R&amp;B 浪潮的源头。</p></div></div>
+    <div class="stats"><div class="stat"><b>1969</b><span>出生年份</span></div><div class="stat"><b>1997</b><span>正式出道</span></div><div class="stat"><b>8</b><span>录音室专辑</span></div><div class="stat"><b>2006</b><span>《今天你要嫁给我》</span></div><div class="stat"><b>R&B</b><span>教父</span></div><div class="stat"><b>至今</b><span>持续创作</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>陶喆</td><th>英文名</th><td>David Tao</td></tr><tr><th>出生</th><td>1969年7月11日，中国香港</td><th>职业</th><td>歌手、词曲作者、音乐制作人</td></tr><tr><th>学历</th><td>加州大学洛杉矶分校（UCLA）</td><th>代表曲目</th><td>《爱，很简单》《今天你要嫁给我》《找自己》《小镇姑娘》《飞机场的10:30》《黑色柳丁》《Melody》</td></tr><tr><th>唱片公司</th><td>侠客唱片 → 环球唱片 → 种子音乐</td><th>活跃地区</th><td>中国台湾、中国大陆、中国香港</td></tr><tr><th>圈内标签</th><td colspan="3">“华语 R&amp;B 教父”；与周杰伦、林俊杰并称华语 R&amp;B 的代表人物。</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：从洛杉矶到台北</h2></div>
+    <div class="grid g2"><div class="card"><h3>音乐世家的熏陶</h3><p>陶喆出生于香港，父亲是台湾著名歌手陶大伟，母亲来自上海。他自幼在美国洛杉矶长大，接受西方的音乐教育，系统学习了钢琴、吉他与爵士和声。</p><p>在UCLA求学期间，他组过乐队，深入接触 R&amp;B、灵魂乐与流行音乐，积累了扎实的创作与制作功底。</p></div><div class="card"><h3>从幕后到幕前</h3><p> returning 台湾后，陶喆最初在幕后工作，为歌手写歌制作。1997年，他发行首张同名专辑《陶喆》，以纯正的 R&amp;B 风格惊艳华语乐坛。</p><p>他的专辑以“DT”为概念，把生活小品与情歌交替呈现，开创了华语专辑“叙事+即兴”的新形态。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：从 R&amp;B 教父到音乐匠心</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1997—1999</div><h4>开创：R&amp;B 的到来</h4><p>首张专辑《陶喆》与《I Love You》把美式 R&amp;B 系统引入华语，《爱，很简单》《找自己》成为经典。</p></div><div class="t-item"><div class="t-year">2000—2003</div><h4>巅峰：黑色柳丁</h4><p>《黑色柳丁》以社会关怀与实验精神获高度评价，《Angel》《Dear God》展现创作深度；同期《小镇姑娘》广为传唱。</p></div><div class="t-item"><div class="t-year">2005—2007</div><h4>高峰：全民金曲</h4><p>《今天你要嫁给我》与蔡依林合唱，成为华语最经典的婚礼歌曲之一；《太美丽》等作品持续畅销。</p></div><div class="t-item"><div class="t-year">2008—2015</div><h4>沉淀：慢工细活</h4><p>产量减少，专注于制作与品质，《69乐章》《再见你好吗》延续其音乐匠心。</p></div><div class="t-item"><div class="t-year">2016—至今</div><h4>经典化与传承</h4><p>参与音乐节目提携后辈，2020年代举办巡演，作品持续被新一代听众发现。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="album" data-date="19971200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>陶喆 <span class="tag gold">首张专辑</span></h3><div class="album-date">1997 · 侠客唱片 · 国语</div></div></div>
+      <p class="note">华语 R&amp;B 的奠基之作，以纯正的和声与转音惊艳乐坛。</p>
+      <div class="tracks"><span class="hi">爱，很简单</span><span class="hi">飞机场的10:30</span><span class="hi">找自己</span><span class="hi">沙滩</span><span class="hi">流沙</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19990900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>I Love You <span class="tag">经典</span></h3><div class="album-date">1999 · 侠客唱片 · 国语</div></div></div>
+      <p class="note">延续 R&amp;B 风格，《找自己》成为励志经典。</p>
+      <div class="tracks"><span class="hi">找自己</span><span class="hi">I Love You</span><span class="hi">小镇姑娘</span><span class="hi">天天</span><span class="hi">着迷</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20020800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>黑色柳丁 <span class="tag gold">巅峰之作</span></h3><div class="album-date">2002 · 环球唱片 · 国语</div></div></div>
+      <p class="note">融合社会关怀与实验精神，被视为华语流行最具思想性的 R&amp;B 专辑之一。</p>
+      <div class="tracks"><span class="hi">黑色柳丁</span><span class="hi">Angel</span><span class="hi">Dear God</span><span class="hi">小镇姑娘</span><span class="hi">Melody</span><span class="hi">月亮代表我的心</span><span class="hi">今天你要嫁给我</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20050700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>太平盛世 <span class="tag">社会观察</span></h3><div class="album-date">2005 · 环球唱片 · 国语</div></div></div>
+      <p class="note">以社会观察为概念，音乐性丰富。</p>
+      <div class="tracks"><span class="hi">爱，很简单</span><span class="hi">太平盛世</span><span class="hi">孙子兵法</span><span class="hi">她说</span><span class="hi">不要乱说</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20061100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>太美丽 <span class="tag gold">全民金曲</span></h3><div class="album-date">2006 · 环球唱片 · 国语</div></div></div>
+      <p class="note">收录《今天你要嫁给我》，成为华语婚礼歌曲的国民经典。</p>
+      <div class="tracks"><span class="hi">今天你要嫁给我</span><span class="hi">太美丽</span><span class="hi">忘不了</span><span class="hi">针叶</span><span class="hi">每一个明天</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20090100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>69乐章 <span class="tag">实验</span></h3><div class="album-date">2009 · 环球唱片 · 国语</div></div></div>
+      <p class="note">以实验性的编曲与深刻歌词，展现陶喆的音乐野心。</p>
+      <div class="tracks"><span class="hi">69乐章</span><span class="hi">Play</span><span class="hi">不爱</span><span class="hi">彦彦</span></div>
+    </div>
+
+    <div class="album" data-t="new" data-date="20130600">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">07</span>再见你好吗 <span class="tag">回归</span></h3><div class="album-date">2013 · 环球唱片 · 国语</div></div></div>
+      <p class="note">睽违多年的作品，回归 R&amp;B 本源。</p>
+      <div class="tracks"><span class="hi">再见你好吗</span><span class="hi">管不着</span><span class="hi">一念之间</span><span class="hi">The One</span><span class="hi">真爱</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1997</td><td><b><b>爱，很简单</b></b></td><td>华语 R&amp;B 最经典的入门曲。以简单的和弦与真挚情感，让 R&amp;B 第一次真正进入华语主流。</td></tr><tr><td>1999</td><td><b><b>找自己</b></b></td><td>励志 R&amp;B 经典，以轻快的节奏与自我追寻的歌词，成为一代人的精神 soundtrack。</td></tr><tr><td>2002</td><td><b><b>黑色柳丁</b></b></td><td>以社会批判为内核的 R&amp;B 实验，是华语流行中罕见的严肃之作。</td></tr><tr><td>2006</td><td><b><b>今天你要嫁给我</b></b></td><td>与蔡依林合唱，成为华语乐坛最具国民度的婚礼歌曲，传唱度极高。</td></tr><tr><td>1999</td><td><b><b>小镇姑娘</b></b></td><td>以叙事性的歌词与轻快的旋律，写都市与乡土的对照，是陶喆最具画面的作品。</td></tr><tr><td>2002</td><td><b><b>Melody</b></b></td><td>以动人的旋律写爱情的失落，是华语 R&amp;B 抒情的典范。</td></tr><tr><td>1997</td><td><b><b>飞机场的10:30</b></b></td><td>以机场为场景的抒情 R&amp;B，转音与和声展现出纯正的美式功底。</td></tr><tr><td>2002</td><td><b><b>Angel</b></b></td><td>以温柔的吉他与真挚的歌词，成为华语流行中最动人的情歌之一。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1997</th><td><b>首张专辑发表会</b><br><span class="sub">以纯正 R&amp;B 惊艳华语乐坛，开启新音乐浪潮。</span></td></tr><tr><th>2003</th><td><b>“黑色柳丁”演唱会</b><br><span class="sub">以高水准的现场编制呈现其音乐的实验性与思想性。</span></td></tr><tr><th>2007</th><td><b>“太美丽”巡演</b><br><span class="sub">以大型制作呈现其经典作品，覆盖两岸三地。</span></td></tr><tr><th>2020年代</th><td><b>巡演与音乐节</b><br><span class="sub">举办多场巡演，持续与新一代听众见面。</span></td></tr></table></div></div>
+      <div class="card"><h3>近年重要舞台</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>2010年代</th><td>参与音乐节目担任导师，提携后辈。</td></tr><tr><th>2020年代</th><td>举办“找自己”等主题巡演，经典作品持续回潮。</td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>综艺与提携后辈</h3><p>陶喆担任多档音乐选秀节目导师，以专业的音乐点评与对 R&amp;B 的深刻理解，影响了大批年轻音乐人。</p><p>他长期致力于音乐教育与文化推广，被视为华语 R&amp;B 的“教父”与传承者。</p></div><div class="card"><h3>行业影响：R&amp;B 浪潮的源头</h3><p>陶喆让华语流行第一次拥有了系统化的 R&amp;B 语言，直接启蒙了周杰伦、林俊杰等后辈。</p><p><div class="callout"><b>分析：</b>他是华语流行"现代化"进程中的关键人物——没有陶喆打开的 R&amp;B 之门，就没有后来百花齐放的华语节奏布鲁斯。</div></p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">他的获奖集中体现了华语乐坛对其 R&amp;B 开创地位的认可。</p><ul><li>多届金曲奖最佳流行音乐演唱专辑、最佳作曲等荣誉</li><li>全球华语音乐榜中榜等多项大奖</li><li>《今天你要嫁给我》获多项年度金曲</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>被视为华语 R&amp;B 教父</li><li>2010年代：获多项音乐贡献荣誉</li></ul><p class="sub">他对华语音乐类型多样性的贡献，影响深远。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为歌手</b><p class="sub">他把 R&amp;B 的转音、和声与即兴带进华语，唱腔极具辨识度，让华语男声有了全新的可能性。</p></div><div><b style="color:var(--accent)">作为创作者</b><p class="sub">词曲编制作一站式，专辑概念完整，兼具商业性与艺术性，是华语最早的全能型音乐人之一。</p></div><div><b style="color:var(--accent)">作为开拓者</b><p class="sub">他是华语 R&amp;B 的教父，作为一种音乐类型在华语扎根的第一推手，影响了一整代音乐人。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>洛杉矶时期（1969—1996）</b><br><span class="sub">接受西方音乐训练，接触 R&amp;B 与爵士，积累创作与制作经验。</span></td></tr><tr><th style="width:92px">开创</th><td><b>R&amp;B 到来（1997—1999）</b><br><span class="sub">首张专辑震惊华语乐坛，奠定 R&amp;B 教父地位。</span></td></tr><tr><th style="width:92px">巅峰</th><td><b>黑色柳丁期（2000—2007）</b><br><span class="sub">《黑色柳丁》《太美丽》达事业高峰，兼具思想性与传唱度。</span></td></tr><tr><th style="width:92px">传承</th><td><b>匠心与沉淀（2008—至今）</b><br><span class="sub">慢工细活，提携后辈，成为华语 R&amp;B 的精神源头。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>华语 R&amp;B 开创者的地位无可替代；创作与制作能力全面；经典作品横跨世代。</p><p><b style="color:var(--gold)">W 短板：</b>产量较低、专辑间隔长；对 R&amp;B 的坚持偶有“曲高和寡”之评；嗓音状态随年龄变化。</p><p><b style="color:var(--green)">O 机会：</b>R&amp;B 在年轻一代中持续流行；综艺与节目让他的专业形象被重新认识。</p><p><b style="color:var(--accent)">T 风险：</b>新音乐人的竞争与市场的快速迭代；经典被过度怀旧消费。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：他改变了什么</h3><p>陶喆的意义，在于他把一种音乐类型“系统地”带进了华语。在他之前，华语也有 R&amp;B 元素，但零散而不成体系；他带来了完整的和声、转音、编曲与制作理念，让华语 R&amp;B 真正生根。他之后，周杰伦、林俊杰等沿着他开的路走出了各自的辉煌。理解他，要把他放在“华语音乐现代化”的脉络里。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>陶喆是一位为一种音乐类型在华语扎根的开拓者。</b>他的《爱，很简单》《找自己》《今天你要嫁给我》，是一代人对 R&amp;B 最初的记忆。</p><p>如果以一个介绍人的身份给出最终判断：<b>他不是销量最高的歌手，却是华语 R&amp;B 无法绕开的起点</b>。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科「陶喆」及各专辑词条、维基百科「陶喆」、环球唱片与侠客唱片资料、金曲奖记录与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>陶喆 DAVID TAO · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

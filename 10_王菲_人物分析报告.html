@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>王菲 FAYE WONG｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"FAYE";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.10</div>
+    <h1>王菲<small>FAYE WONG · 1969—</small></h1>
+    <p class="lead">她是华语乐坛最具美学辨识度的天后。王菲以空灵的嗓音、另类的选曲和极度自我的表达，把流行音乐变成一种先锋艺术与大众情感的交汇。她的每一次亮相都是一种态度的宣示。这是一份关于“个性如何成为统治力”的档案。</p>
+    <div class="meta"><span><b>出生</b> 1969.08.08 · 中国北京</span><span><b>出道</b> 1987</span><span><b>活跃</b> 1987 — 至今</span><span><b>身份</b> 歌手 / 演员</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位歌手，是<span class="hl">王菲（Faye Wong）</span>。如果只用一句话概括她：<b>她是华语乐坛最“自我”也最“超前”的天后——用一副空灵的嗓子，重新定义了流行的边界</b>。《红豆》《我愿意》《传奇》《匆匆那年》跨越了二十多年，仍然是华语抒情与独立的双重标杆。接下来的这份档案，我会完整地讲一遍她的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① 空灵声线</h3><p class="sub">她独特的嗓音兼具清冷与温度，气声与假声的运用极具个人印记，成为华语乐坛最难模仿的声音之一。</p></div><div class="card"><h3>② 审美先锋</h3><p class="sub">从翻唱 Cocteau Twins 到与窦唯、张亚东的合作，她持续把另类、独立音乐带入主流视野。</p></div><div class="card"><h3>③ 现象级影响</h3><p class="sub">她的每一张专辑、每一场演唱会都是文化事件，影响横跨音乐、时尚与公众议题。</p></div></div>
+    <div class="stats"><div class="stat"><b>1969</b><span>出生年份</span></div><div class="stat"><b>1987</b><span>正式出道</span></div><div class="stat"><b>9+</b><span>录音室专辑</span></div><div class="stat"><b>1994</b><span>香港红馆首唱</span></div><div class="stat"><b>天后</b><span>称号</span></div><div class="stat"><b>至今</b><span>影响力延续</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>王菲（原名王菲，曾用艺名王靖雯）</td><th>英文名</th><td>Faye Wong</td></tr><tr><th>出生</th><td>1969年8月8日，中国北京</td><th>职业</th><td>歌手、演员</td></tr><tr><th>学历</th><td>北京东直门中学</td><th>代表曲目</th><td>《红豆》《我愿意》《传奇》《匆匆那年》《天空》《梦中人》《你快乐所以我快乐》《人间》《流年》</td></tr><tr><th>唱片公司</th><td>新艺宝 → 福茂 → EMI → 环球</td><th>活跃地区</th><td>两岸三地</td></tr><tr><th>圈内标签</th><td colspan="3">“华语歌坛天后”“空灵歌后”；被视为华语流行最具艺术气质的歌手之一。</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：从北京少女到香港天后</h2></div>
+    <div class="grid g2"><div class="card"><h3>北京的文艺家庭</h3><p>王菲出生于北京一个文艺家庭，父亲从事地质工作，母亲是歌剧演员。她自幼学习音乐，13岁随全家迁居香港。</p><p>到香港后她曾经历一段适应期，后在母亲的鼓励下学习声乐，逐步走上歌唱道路。</p></div><div class="card"><h3>从王靖雯到王菲</h3><p>1987年，她以艺名“王靖雯”参加香港歌唱比赛出道，早期作品风格偏商业化。1989年赴美国进修音乐，1990年回港后逐渐确立个人风格。</p><p>1994年她改用本名“王菲”发行《谜》等专辑，以空灵的唱腔和另类的选曲惊艳乐坛，从此开启“王菲时代”。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：不断重塑自我的天后</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1987—1993</div><h4>起步：王靖雯时期</h4><p>赴港出道，发行多张专辑，逐步积累人气，赴美进修后确立创作方向。</p></div><div class="t-item"><div class="t-year">1994—1997</div><h4>巅峰：王菲时代</h4><p>《谜》《天空》《只爱陌生人》等经典问世，《红豆》《我愿意》成为传世金曲，红馆演唱会轰动。</p></div><div class="t-item"><div class="t-year">1998—2001</div><h4>先锋：实验与跨界</h4><p>与窦唯、张亚东合作，翻唱 Cocteau Twins，发行《只爱陌生人》《寓言》，艺术性达到顶峰。</p></div><div class="t-item"><div class="t-year">2002—2010</div><h4>沉淀与复出</h4><p>一度淡出专注家庭，2010年以巡演复出，2010年底春晚演唱《传奇》再度引发轰动。</p></div><div class="t-item"><div class="t-year">2011—至今</div><h4>天后神话</h4><p>持续参与晚会与音乐节目，《匆匆那年》等作品持续传唱，演唱会一票难求，成为跨世代的文化符号。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="album" data-date="19940700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>谜 <span class="tag gold">成名作</span></h3><div class="album-date">1994 · 新艺宝 · 粤语</div></div></div>
+      <p class="note">以“王菲”之名发行的关键专辑，空灵唱腔惊艳乐坛。</p>
+      <div class="tracks"><span class="hi">梦中人</span><span class="hi">天空</span><span class="hi">知己知彼</span><span class="hi">guest</span><span class="hi">敷衍</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19940900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>天空 <span class="tag gold">经典</span></h3><div class="album-date">1994 · 新艺宝 · 国语</div></div></div>
+      <p class="note">同名主打成为华语抒情经典，奠定国语天后地位。</p>
+      <div class="tracks"><span class="hi">天空</span><span class="hi">我愿意</span><span class="hi">棋子</span><span class="hi">誓言</span><span class="hi">不爱我了</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19951200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>菲靡靡之音 <span class="tag">翻唱经典</span></h3><div class="album-date">1995 · 新艺宝 · 国语</div></div></div>
+      <p class="note">翻唱邓丽君经典，以另类唱腔重新诠释，引发广泛讨论。</p>
+      <div class="tracks"><span class="hi">南海姑娘</span><span class="hi">我只在乎你</span><span class="hi">月光小夜曲</span><span class="hi">雪中莲</span><span class="hi">千言万语</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19960700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>浮躁 <span class="tag">实验</span></h3><div class="album-date">1996 · 新艺宝 · 国语</div></div></div>
+      <p class="note">高度实验性的作品，几乎无完整歌词，展现王菲的艺术野心。</p>
+      <div class="tracks"><span class="hi">浮躁</span><span class="hi">扫兴</span><span class="hi">野三坡</span><span class="hi">无常</span><span class="hi">闲云</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19970900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>王菲 <span class="tag gold">巅峰</span></h3><div class="album-date">1997 · 新艺宝 · 国语</div></div></div>
+      <p class="note">收录《你快乐所以我快乐》等经典，是她艺术性与流行性结合的巅峰。</p>
+      <div class="tracks"><span class="hi">你快乐所以我快乐</span><span class="hi">人间</span><span class="hi">大约冬季</span><span class="hi">娱乐场</span><span class="hi">小聪明</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19980900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>唱游 <span class="tag">实验</span></h3><div class="album-date">1998 · 新艺宝 · 国语</div></div></div>
+      <p class="note">与张亚东深度合作，风格前卫，被视为华语实验流行的代表作。</p>
+      <div class="tracks"><span class="hi">感情生活</span><span class="hi">半途而废</span><span class="hi">脸</span><span class="hi">IRIS</span><span class="hi">醒不来</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19990900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">07</span>只爱陌生人 <span class="tag">经典</span></h3><div class="album-date">1999 · EMI · 国语</div></div></div>
+      <p class="note">翻唱 Cocteau Twins 的《尽情》等作品，展现独特的审美取向。</p>
+      <div class="tracks"><span class="hi">只爱陌生人</span><span class="hi">百年孤寂</span><span class="hi">蝴蝶</span><span class="hi">过眼云烟</span><span class="hi"> foregone</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20001000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">08</span>寓言 <span class="tag">概念</span></h3><div class="album-date">2000 · EMI · 国语</div></div></div>
+      <p class="note">以寓言为概念的实验专辑，歌词与编曲高度概念化。</p>
+      <div class="tracks"><span class="hi">寓言</span><span class="hi">新房客</span><span class="hi">香奈儿</span><span class="hi">阿修罗</span><span class="hi">如果你是假的</span></div>
+    </div>
+
+    <div class="album" data-t="new" data-date="20100900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">09</span>传奇（单曲） <span class="tag alt">现象级</span></h3><div class="album-date">2010 · 环球 · 国语</div></div></div>
+      <p class="note">2010年春晚演唱后爆红，成为新时代最具传唱度的华语金曲之一。</p>
+      <div class="tracks"><span class="hi">传奇</span><span class="hi">红豆</span><span class="hi">我愿意</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1994</td><td><b><b>我愿意</b></b></td><td>王菲最具代表性的情歌之一，以极简的编曲与克制的唱腔，写出爱情的纯粹与坚定。</td></tr><tr><td>1994</td><td><b><b>天空</b></b></td><td>同名专辑主打，空灵的声线与开阔的旋律，成为华语抒情的经典。</td></tr><tr><td>1994</td><td><b><b>红豆</b></b></td><td>以婉约的旋律与诗意的歌词，成为王菲传唱度最高的作品之一。</td></tr><tr><td>2010</td><td><b><b>传奇</b></b></td><td>春晚演唱后成为现象级金曲，跨越年龄层传唱，是她复出后的代表作。</td></tr><tr><td>1997</td><td><b><b>你快乐所以我快乐</b></b></td><td>以另类的编曲与独特的咬字，成为华语流行中最具个性气质的作品之一。</td></tr><tr><td>1997</td><td><b><b>人间</b></b></td><td>以温暖的歌词与克制的情感，展现王菲少见的温情一面。</td></tr><tr><td>2014</td><td><b><b>匆匆那年</b></b></td><td>电影同名主题曲，以淡淡的感伤写青春，成为新时代的怀旧经典。</td></tr><tr><td>1996</td><td><b><b>浮躁</b></b></td><td>高度实验性的作品，展现王菲突破流行框架的艺术勇气。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1994—1995</th><td><b>香港红馆首场个唱</b><br><span class="sub">以空灵的舞台美学惊艳香港乐坛，奠定天后地位。</span></td></tr><tr><th>1990年代</th><td><b>多轮大型巡演</b><br><span class="sub">以极简而前卫的舞台设计，重新定义华语演唱会的美学。</span></td></tr><tr><th>2010—2011</th><td><b>“巡唱”复出巡演</b><br><span class="sub">复出后举办大规模巡演，票房与口碑双高。</span></td></tr><tr><th>2020年代</th><td><b>晚会与音乐节</b><br><span class="sub">参与央视晚会与大型音乐活动，持续保持影响力。</span></td></tr></table></div></div>
+      <div class="card"><h3>近年重要舞台</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>2010</th><td>央视春晚演唱《传奇》，引发全国性的传唱热潮。</td></tr><tr><th>2020—2024</th><td>参与多档音乐节目与晚会，经典曲目持续回潮。</td></tr><tr><th>2025</th><td>演唱会与音乐活动持续，影响力跨越世代。</td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>电影：文艺气质的一面</h3><p>王菲参演过《重庆森林》《东邪西毒》《花样年华》《2046》等华语经典电影，其独特的气质与王家卫等导演的美学高度契合。</p><p>她也为多部电影演唱主题曲，《匆匆那年》《因为你》等成为华语电影音乐的经典。</p></div><div class="card"><h3>公众形象：不解释的天后</h3><p>王菲以极少曝光、不多解释的个性著称，这种“疏离感”反而强化了她的美学吸引力。</p><p><div class="callout"><b>分析：</b>王菲证明了在流行工业中，“个性”本身可以成为最强的竞争力。她不迎合、不量产，却每次出现都能定义时代情绪。</div></p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">她的奖项体现了华语乐坛对其艺术性与影响力的双重认可。</p><ul><li>多届金曲奖最佳国语女歌手、香港十大中文金曲等荣誉</li><li>全球华语音乐榜中榜、MusicRadio 等两岸三地多项大奖</li><li>多首歌曲获选年度金曲与世纪金曲</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>多次获电影金像奖、金马奖最佳女主角提名</li><li>被视为华语流行美学的标志性人物</li></ul><p class="sub">她在电影与时尚领域的影响力，与音乐相互成就。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为歌手</b><p class="sub">她空灵、清冷的嗓音与独特的咬字，构成华语乐坛最难复制的声音标识。</p></div><div><b style="color:var(--accent)">作为艺术家</b><p class="sub">她持续引入另类、独立音乐，与顶尖创作者合作，把流行歌提升至艺术表达的层面。</p></div><div><b style="color:var(--accent)">作为文化符号</b><p class="sub">她的每一次选择——选曲、造型、生活方式——都成为公众讨论的焦点，定义了华语流行的一种美学态度。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>王靖雯时期（1987—1993）</b><br><span class="sub">赴港出道，赴美进修，逐步确立音乐方向。</span></td></tr><tr><th style="width:92px">巅峰</th><td><b>王菲时代（1994—1997）</b><br><span class="sub">《天空》《红豆》《我愿意》等经典问世，成为华语天后。</span></td></tr><tr><th style="width:92px">先锋</th><td><b>实验跨界（1998—2001）</b><br><span class="sub">与张亚东、窦唯合作，引入独立音乐，艺术性达到顶峰。</span></td></tr><tr><th style="width:92px">传奇</th><td><b>沉淀与复出（2002—至今）</b><br><span class="sub">短暂淡出后以《传奇》等现象级作品回归，成为跨世代符号。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>声音辨识度与美学气质在华语乐坛独一无二；艺术前瞻性强，作品具备长期价值；跨世代的文化影响力。</p><p><b style="color:var(--gold)">W 短板：</b>产量低、间隔长；高度个人化的风格对听众有门槛；现场演唱状态偶有争议。</p><p><b style="color:var(--green)">O 机会：</b>经典作品在流媒体与短视频持续回潮；怀旧浪潮让她的美学被新一代重新发现。</p><p><b style="color:var(--accent)">T 风险：</b>个性化表达与大众期待之间的张力；经典被过度符号化消费的风险。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：她为何不可替代</h3><p>王菲的独特，在于她把“个性”变成了“统治力”。在华语乐坛，多数歌手追求被喜爱，而她追求的是“真实”——她的选曲、唱腔、造型乃至生活方式，都贯彻着一种不迎合的态度。正是这种态度，让她成为一个时代的审美坐标。理解她，要理解“流行音乐中的艺术自主”有多难得。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>王菲是一位把个性活成美学的天后。</b>她的《我愿意》《红豆》《传奇》，是几代人对“好声音”和“好态度”的共同想象。</p><p>如果以一个介绍人的身份给出最终判断：<b>她不是最高产的歌手，却是华语乐坛最具美学辨识度的天后</b>。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科「王菲」及各专辑词条、维基百科「王菲」、新艺宝与 EMI 唱片目录、金曲奖记录与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>王菲 FAYE WONG · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

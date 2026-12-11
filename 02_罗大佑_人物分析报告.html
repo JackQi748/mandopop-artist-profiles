@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>罗大佑 LAMA LUO｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"LAMA";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.02</div>
+    <h1>罗大佑<small>LAMA LUO · 1954—</small></h1>
+    <p class="lead">如果说邓丽君定义了华语流行乐“怎么唱”，那么罗大佑定义了华语流行乐“怎么想”。他以《童年》《亚细亚的孤儿》《明天会更好》把文学的批判性、历史的重量与时代情绪第一次大规模注入流行音乐，让流行歌从娱乐变成一代人思考自身处境的方式。这是一份关于“歌手作为时代知识者”的档案。</p>
+    <div class="meta"><span><b>出生</b> 1954.07.20 · 中国台湾台北</span><span><b>出道</b> 1974</span><span><b>活跃</b> 1974 — 至今</span><span><b>身份</b> 歌手 / 词曲作者 / 制作人</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位歌手，是<span class="hl">罗大佑（Lama Luo）</span>。如果只用一句话概括他：<b>他是华语流行音乐的“教父”——不是因为它销量最高，而是因为他第一次让流行歌承载了文学、历史与批判的重量</b>。他是医生出身，却选择写歌；他的《童年》让全世界的华人孩子都学会了同一段旋律；《亚细亚的孤儿》把身份的困境唱成时代的嘶喊；《明天会更好》则成为华语流行史上最具规模的公益合唱。接下来的这份档案，我会从他的成长、作品、舞台与行业位置，完整地讲一遍他的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① 医生转身写歌</h3><p class="sub">台大医学系毕业，执业医师，却在1970年代选择以音乐为业。他的歌词常带知识分子的思辨与批判，这在当时的华语歌坛几乎前所未见。</p></div><div class="card"><h3>② 时代的声音档案</h3><p class="sub">《童年》《鹿港小镇》《亚细亚的孤儿》《爱人同志》——他的作品序列几乎构成一部1980年代华语社会的情绪史。</p></div><div class="card"><h3>③ 创造性的“著作权意识”</h3><p class="sub">他是最早在华语乐坛强调词曲著作权、建立版权代理体系的音乐人之一，推动行业从“唱片公司主导”走向“创作者受尊重”。</p></div></div>
+    <div class="stats"><div class="stat"><b>1954</b><span>出生年份</span></div><div class="stat"><b>1974</b><span>正式出道</span></div><div class="stat"><b>12</b><span>录音室专辑</span></div><div class="stat"><b>1982</b><span>《童年》现象</span></div><div class="stat"><b>2004</b><span>金曲奖特别贡献</span></div><div class="stat"><b>至今</b><span>持续创作</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>罗大佑</td><th>英文名</th><td>Lama Luo</td></tr><tr><th>昵称</th><td>大佑、教父</td><th>出生</th><td>1954年7月20日，中国台湾台北市</td></tr><tr><th>籍贯</th><td>广东梅县</td><th>星座 / 血型</th><td>巨蟹座 / O 型</td></tr><tr><th>身高</th><td>约 172 cm</td><th>语言</th><td>国语、粤语、英语、闽南语</td></tr><tr><th>学历</th><td>台湾大学医学系毕业</td><th>职业</th><td>歌手、词曲作者、音乐制作人、作家</td></tr><tr><th>出道作品</th><td>《歌》系列（1974，为电影配乐）</td><th>代表曲目</th><td>《童年》《鹿港小镇》《亚细亚的孤儿》《明天会更好》《爱人同志》《恋曲1990》《你的样子》《光阴的故事》《东方之珠》</td></tr><tr><th>唱片公司</th><td>滚石唱片 → 音乐工厂 → 大佑音乐</td><th>活跃地区</th><td>中国台湾、中国香港、中国大陆、东南亚</td></tr><tr><th>圈内标签</th><td colspan="3">“华语流行音乐教父”“音乐诗人”；与李宗盛、李寿全并称华语流行最重要的创作人。</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：从医学系到歌坛的“叛逃”</h2></div>
+    <div class="grid g2"><div class="card"><h3>医学世家的叛逆儿子</h3><p>罗大佑出生于台北一个医学世家，父亲与母亲都是医生，家中五个孩子，他排行第二。他从小接受严格的古典音乐训练，学钢琴，却对流行音乐与文学有更强烈的兴趣。</p><p>1970年代就读台湾大学医学系期间，他开始为电影配乐、写歌。1974年为电影《闪亮的日子》创作主题曲，正式踏入乐坛；1975年发表第一首广为流传的作品《歌》，从此一发不可收拾。</p></div><div class="card"><h3>从“医生”到“音乐人”</h3><p>大学毕业后，罗大佑曾在台北的一家医院短暂执业，但很快确认音乐才是自己的出路。1979年他推出首张专辑《西游记》，以实验性的编曲和批判性的歌词引起关注。</p><p>1981年《童年》、1982年《鹿港小镇》相继推出，他彻底确立“创作歌手”身份。1982年《之乎者也》专辑被视为华语流行乐的转折点——把文学性、社会批判与摇滚结合起来，让流行歌第一次成为“有意义”的表达。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：从时代批判到文化重建</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1974—1980</div><h4>起点：电影配乐与初啼</h4><p>为电影《闪亮的日子》等配乐，发表《歌》《望春风》等早期作品。以医疗为背景的“业余创作者”身份，逐步积累词曲功底与业内人脉。</p></div><div class="t-item"><div class="t-year">1981—1984</div><h4>巅峰：时代之声</h4><p>专辑《童年》《鹿港小镇》《未来的主人翁》相继推出，《亚细亚的孤儿》成为时代寓言。1983年在香港红馆开唱，成为首位在红馆开个人演唱会的中国台湾创作歌手。1985年发起并制作《明天会更好》，集合60余位歌手合唱，成为华语公益音乐里程碑。</p></div><div class="t-item"><div class="t-year">1988—1994</div><h4>移居香港：文化工厂</h4><p>1988年赴香港发展，创立“音乐工厂”，制作《爱人同志》等专辑。《东方之珠》《皇后大道东》以香港视角书写身份与时代，影响深远。1991年《恋曲1990》《你的样子》成为电影《阿郎的故事》金曲，传唱度极高。</p></div><div class="t-item"><div class="t-year">1995—2010</div><h4>回流与沉淀</h4><p>1990年代后期减少产量，转向音乐创作与版权事业。2004年获金曲奖“特别贡献奖”。2000年代持续举办巡回演唱会，以“罗大佑音乐”品牌重新整理作品，并参与各类文化节目。</p></div><div class="t-item"><div class="t-year">2011—至今</div><h4>经典化与再出发</h4><p>2011年起在大陆举办多场大型巡演，与新一代乐迷重建连接。2020年后仍持续创作与演出，2021年发行新作，2020年代多次参加音乐节与大型晚会，被视为华语流行乐的“活化石”与精神坐标。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="album" data-date="19790600">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>西游记 <span class="tag">首张专辑</span></h3><div class="album-date">1979 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">首张个人专辑，实验性编排与批判性歌词初露锋芒，被视为华语流行“创作专辑”意识的起点。</p>
+      <div class="tracks"><span class="hi">西游记</span><span class="hi">枯梧树</span><span class="hi">似曾相识</span><span>盲聋</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19810300">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>童年 <span class="tag gold">划时代</span></h3><div class="album-date">1981 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">同名主打成为华语世界传唱度最高的儿歌之一，整张专辑以温暖的怀旧笔触，开启罗大佑的“时代书写”。</p>
+      <div class="tracks"><span class="hi">童年</span><span class="hi">光阴的故事</span><span class="hi">是否</span><span class="hi">贝壳</span><span>爱的箴言</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19820400">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>之乎者也 <span class="tag gold">摇滚转折</span></h3><div class="album-date">1982 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">华语流行乐史上最具批判性的专辑之一，把文言、摇滚与社会观察熔于一炉，被视为“华语摇滚的第一声”。</p>
+      <div class="tracks"><span class="hi">之乎者也</span><span class="hi">鹿港小镇</span><span class="hi">麻雀</span><span class="hi">亚细亚的孤儿</span><span class="hi">现象七十二变</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19830700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>未来的主人翁 <span class="tag">时代寓言</span></h3><div class="album-date">1983 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">以更庞大的编曲和更尖锐的歌词，描绘现代化进程中的焦虑与失语，是罗大佑最具思想密度的作品之一。</p>
+      <div class="tracks"><span class="hi">未来的主人翁</span><span class="hi">现象七十二变</span><span class="hi">小妹</span><span class="hi">亚细亚的孤儿</span><span>爱的箴言</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19840500">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>家III <span class="tag">人文</span></h3><div class="album-date">1984 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">以“家”为概念，串联个人记忆与时代变迁，风格较前作温润。</p>
+      <div class="tracks"><span class="hi">家III</span><span class="hi">母亲</span><span class="hi">穿过你的黑发的我的手</span><span class="hi">我所不能了解的事</span></div>
+    </div>
+
+    <div class="album" data-t="ep" data-date="19851200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>明天会更好 <span class="tag alt">公益合唱</span></h3><div class="album-date">1985 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">罗大佑制作、60余位歌手共同演唱的公益单曲，成为华语流行史上最具规模的合唱行动，影响远超音乐本身。</p>
+      <div class="tracks"><span class="hi">明天会更好（群星合唱）</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19881200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">07</span>爱人同志 <span class="tag">香港时期</span></h3><div class="album-date">1988 · 滚石唱片 · 国语</div></div></div>
+      <p class="note">移居香港后的首张重要作品，以更成熟的编曲处理爱情与政治的隐喻，被视为其创作巅峰之一。</p>
+      <div class="tracks"><span class="hi">爱人同志</span><span class="hi"></span><span class="hi">东方之珠</span><span class="hi">不知不觉</span><span class="hi">坚守</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19910600">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">08</span>皇后大道东 <span class="tag alt">香港叙事</span></h3><div class="album-date">1991 · 音乐工厂 · 粤语</div></div></div>
+      <p class="note">与林夕合作的粤语专辑，以香港地标为切口书写时代焦虑，是“音乐工厂”最具代表性的作品。</p>
+      <div class="tracks"><span class="hi">皇后大道东</span><span class="hi">东方之珠</span><span class="hi">侬本多情</span><span class="hi">在许多的年代</span><span>情人眼里</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19921100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">09</span>爱人同志（精选） <span class="tag alt">精选</span></h3><div class="album-date">1992 · 音乐工厂 · 国语</div></div></div>
+      <p class="note">整理香港时期的代表作，让内地听众系统接触罗大佑的中期创作。</p>
+      <div class="tracks"><span class="hi">恋曲1990</span><span class="hi">你的样子</span><span class="hi">明天的明天</span><span class="hi">爱人同志</span><span class="hi">东方之珠</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20040900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">10</span> <span class="tag">后期创作</span></h3><div class="album-date">2004 · 大佑音乐 · 国语</div></div></div>
+      <p class="note">千禧年后的创作延续，风格更趋内省，以吉他与人声为主。</p>
+      <div class="tracks"><span class="hi">停不住的爱人</span><span class="hi">我的生命我的爱</span><span class="hi">时光在流逝</span><span class="hi">同学会</span></div>
+    </div>
+
+    <div class="album" data-t="new" data-date="20210700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">11</span>安可曲 <span class="tag alt">近年创作</span></h3><div class="album-date">2021 · 大佑音乐 · 国语</div></div></div>
+      <p class="note">近年发行的新作，以“安可”为概念回望数十年的创作生涯。</p>
+      <div class="tracks"><span class="hi">安可曲</span><span class="hi">陪你长大</span><span class="hi">给现在的我</span><span class="hi">岁月流沙</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1981</td><td><b><b>童年</b></b></td><td>华语世界传唱度最高的旋律之一。以极简的木吉他与童真视角，写出所有人共有的成长记忆，成为跨越语言与世代的“华语儿歌”标准。</td></tr><tr><td>1982</td><td><b><b>鹿港小镇</b></b></td><td>华语流行中最早直面“现代化代价”的作品之一。以小镇青年进城后的失落，写出台湾经济起飞时期的精神创伤，被视为华语摇滚的现实主义开端。</td></tr><tr><td>1983</td><td><b><b>亚细亚的孤儿</b></b></td><td>罗大佑最具历史重量的作品。借吴浊流小说标题，把身份的漂泊与历史的失语唱成时代的嘶喊，是华语流行中罕见的“史诗性”歌曲。</td></tr><tr><td>1985</td><td><b><b>明天会更好</b></b></td><td>罗大佑制作、数十位歌手参与演唱的公益巨作，成为华语流行史上最具规模与影响力的合唱，定义了“音乐可以介入社会”的想象。</td></tr><tr><td>1982</td><td><b><b>光阴的故事</b></b></td><td>以温柔的旋律回望时间，成为华语“怀旧叙事”的范本，至今仍是电影、晚会与毕业场景的高频曲目。</td></tr><tr><td>1988</td><td><b><b>爱人同志</b></b></td><td>将爱情与政治隐喻交织，标题本身就成为一代人讨论“个人与时代”关系的文化符号。</td></tr><tr><td>1990</td><td><b><b>恋曲1990</b></b></td><td>电影《阿郎的故事》主题曲，以简洁的旋律与宿命感的歌词，成为罗大佑传唱度最高的情歌之一。</td></tr><tr><td>1990</td><td><b><b>你的样子</b></b></td><td>同属《阿郎的故事》音乐序列，以“不变的样子”写尽时光与爱情的错位，是华语“电影金曲”的经典。</td></tr><tr><td>1991</td><td><b><b>东方之珠</b></b></td><td>以香港为意象，写出殖民时代结束前后的身份想象，成为两岸三地共同传唱的城市之歌。</td></tr><tr><td>1982</td><td><b><b>之乎者也</b></b></td><td>标题曲以文言与摇滚的碰撞，调侃教育与体制，是华语流行中最具“批判性幽默”的作品。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1983</th><td><b>香港红馆个人演唱会</b><br><span class="sub">成为首位在香港红馆开个人演唱会的中国台湾创作歌手，开创创作歌手的大型现场模式。</span></td></tr><tr><th>1985</th><td><b>《明天会更好》群星合唱</b><br><span class="sub">发起并制作数十位歌手参与的公益合唱，成为华语流行史上规模最大的音乐行动之一。</span></td></tr><tr><th>1990年代</th><td><b>音乐工厂时期演唱会</b><br><span class="sub">在香港与东南亚举办多场演出，以《爱人同志》《皇后大道东》等作品构建“时代叙事”式现场。</span></td></tr><tr><th>2010年代</th><td><b>大陆巡回演唱会</b><br><span class="sub">在大陆多地举办大型个唱，与新一代乐迷重建连接，证明经典作品的长尾号召力。</span></td></tr></table></div></div>
+      <div class="card"><h3>近年重要舞台</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>2020—2021</th><td>参加多档音乐节目与晚会，以《明天会更好》等作品参与公益与时代主题的集体演出。</td></tr><tr><th>2021</th><td>发行新专辑《安可曲》，以“安可”为概念回望创作生涯，并举办相关主题演出。</td></tr><tr><th>2023—2025</th><td>持续参与音乐节、颁奖礼与大型晚会，被业界视为华语流行乐的精神坐标与“活化石”。</td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>电影与音乐：另一种叙事</h3><p>罗大佑的 many 作品通过电影获得更广泛的传播。1990年电影《阿郎的故事》以《恋曲1990》《你的样子》成为华语电影音乐的经典案例；他也为多部电影担任配乐与主题曲创作，把“作者音乐”带入商业电影。</p><p>他的音乐常被用于历史、青春与怀旧题材的影视作品，成为导演调用“时代感”时的首选声音。</p></div><div class="card"><h3>综艺与文化节目：知识分子的公共表达</h3><p>罗大佑参与过《我是歌手》《声生不息》等多档音乐与文化节目，也常在讲座、访谈与文化论坛中谈论音乐、版权与社会议题。</p><p><div class="callout"><b>分析：</b>与其他歌手不同，罗大佑的公共形象始终带有“知识者”的色彩。他谈音乐时谈的是时代、历史与版权制度——这让他在华语乐坛的位置，更像一位“用歌曲写作的思想者”。</div></p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">他的荣誉更多来自行业对其“开创性”的追认，而非单纯的销量或打榜成绩。</p><ul><li>1981—1983：多张专辑获台湾金唱片与唱片销量奖项</li><li>1985：《明天会更好》获多项公益与音乐特别荣誉</li><li>1991：《皇后大道东》获香港乐坛多项大奖</li><li>2004：获台湾金曲奖“特别贡献奖”</li><li>2010年代：多次获选“华语流行音乐最具影响力创作人”</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>1983：成为首位在香港红馆开唱的中国台湾创作歌手</li><li>1990：《恋曲1990》《你的样子》成为电影《阿郎的故事》经典金曲</li><li>2000年代：推动华语音乐著作权制度建设，被视为行业奠基者之一</li><li>2020年代：作品持续入选各类“华语经典金曲”榜单</li></ul><p class="sub">他对行业制度的影响，某种程度上比个人奖项更深远。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为歌手</b><p class="sub">他的声音并不“漂亮”，甚至带着沙哑与粗糙，但正是这种质感承载了歌词的重量。他证明流行歌的演唱可以“不以音色取胜”，而以情绪与思想取胜。</p></div><div><b style="color:var(--accent)">作为创作者</b><p class="sub">他是华语流行乐最早的“作者型”音乐人之一——词曲、编曲、制作一手包办，并把文学、历史与社会观察带入流行歌，让其成为“可思考的文本”。</p></div><div><b style="color:var(--accent)">作为行业推动者</b><p class="sub">他最早在华语乐坛强调词曲著作权、推动版权代理制度，让创作者获得应有的尊重与回报，深刻改变了行业的利益结构。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>医学与配乐期（1974—1980）</b><br><span class="sub">医学系出身，以电影配乐与零星创作起步，积累词曲与制作经验，逐步确立“创作歌手”身份。</span></td></tr><tr><th style="width:92px">突破</th><td><b>时代之声期（1981—1985）</b><br><span class="sub">《童年》《鹿港小镇》《亚细亚的孤儿》相继问世，把文学性与社会批判带入流行歌，成为一代人的声音。</span></td></tr><tr><th style="width:92px">转型</th><td><b>香港时期（1988—1994）</b><br><span class="sub">赴港创立音乐工厂，《爱人同志》《皇后大道东》以香港视角书写身份与时代，完成从台湾到华语的视野扩展。</span></td></tr><tr><th style="width:92px">经典</th><td><b>沉淀与经典化（1995—至今）</b><br><span class="sub">减少产量、推动版权事业，以巡演与新作持续与新一代听众对话，成为华语流行乐的精神坐标。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>作品的思想密度与文学性在华语流行中罕有其匹；开创“创作歌手”与版权意识，影响整个行业结构；金曲跨越世代，具有经典化的长尾效应。</p><p><b style="color:var(--gold)">W 短板：</b>嗓音条件并不出众，现场表现更多依赖作品而非演唱技巧；产量偏低，且部分作品因时代语境对年轻听众门槛较高；观点性强，偶有争议。</p><p><b style="color:var(--green)">O 机会：</b>怀旧与文化寻根需求让他的作品在短视频与综艺中持续回潮；华语音乐版权环境的改善，验证了他当年的倡导；经典作品的新编与翻唱空间巨大。</p><p><b style="color:var(--accent)">T 风险：</b>时代语境变化使部分作品的批判锋芒被稀释；“教父”称谓可能遮蔽其音乐本身的多样性；经典被过度符号化消费的风险。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：他为什么是“教父”</h3><p>罗大佑被称为“教父”，并非因为销量或传唱度——邓丽君、张学友在这些指标上远超他。他真正的位置，是他让华语流行歌第一次“能思考”。在他之前，流行歌主要是娱乐与抒情；在他之后，流行歌可以是《亚细亚的孤儿》那样的历史追问，可以是《鹿港小镇》那样的社会批评，也可以是《明天会更好》那样的公共行动。他把知识分子的写作方式带进了流行音乐工业，并推动版权制度让创作者被尊重。理解他，要把他放在“华语流行乐如何获得思想能力”这条线索里——这是他不可替代的真正原因。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>罗大佑是一位用流行歌写作时代的“音乐知识分子”。</b>他的作品序列几乎构成一部1980年代至今华语社会的情绪史：从《童年》的温柔怀旧，到《亚细亚的孤儿》的沉痛追问，再到《明天会更好》的公共关怀。他证明了流行音乐可以不只是娱乐，而是一种严肃的表达。</p><p>如果以一个介绍人的身份给出最终判断：<b>他不是最会唱歌的人，却是华语流行乐里最重要的“作者”之一</b>。当一个歌手能让一整代人通过他的歌理解自己的时代，他的价值早已超出音乐榜单。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科「罗大佑」及各专辑词条、维基百科「罗大佑」、滚石唱片与音乐工厂公开资料、金曲奖官方记录、Apple Music / Spotify / KKBOX 作品页、文化访谈与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>罗大佑 LAMA LUO · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

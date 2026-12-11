@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>周杰伦 JAY CHOU｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"JAY";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.03</div>
+    <h1>周杰伦<small>JAY CHOU · 1979—</small></h1>
+    <p class="lead">他不是最会唱歌的，却最有可能是华语流行乐过去二十年里最重要的人。周杰伦以含混咬字、和弦爵士与中国风旋律，改写华语 R&amp;B 的语法；他把专辑做成一代人的成长日记，也让“华语音乐可以是什么样”这个问题有了全新的答案。这是一份关于“流行音乐如何被一个人重塑”的档案。</p>
+    <div class="meta"><span><b>出生</b> 1979.01.18 · 中国台湾新北</span><span><b>出道</b> 2000</span><span><b>活跃</b> 2000 — 至今</span><span><b>身份</b> 歌手 / 词曲作者 / 制作人 / 演员</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位歌手，是<span class="hl">周杰伦（Jay Chou）</span>。如果只用一句话概括他：<b>他是千禧年后华语乐坛最具统治力的创作者，以“中国风”和含混 R&amp;B 重新定义了华语流行的听觉审美</b>。2000年，一首《龙卷风》让华语乐坛听到了从未有过的节奏；此后《青花瓷》《双截棍》《晴天》《夜曲》一首首成为一代人的青春注脚。二十多年过去，他的歌仍然是流媒体与 KTV 的常青树。接下来的这份档案，我会从他的成长、作品、舞台与行业位置，完整地讲一遍他的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① 古典功底 + R&amp;B</h3><p class="sub">4岁学钢琴、高中主修古典音乐，把巴洛克和弦、爵士与黑人节奏带进华语流行，形成独树一帜的“周氏风格”。</p></div><div class="card"><h3>② 专辑即日记</h3><p class="sub">从《Jay》到《叶惠美》《七里香》《青花瓷》，每张专辑都是一代人的成长坐标，销量与口碑长期领跑。</p></div><div class="card"><h3>③ 跨媒介影响</h3><p class="sub">从音乐到电影、综艺、时尚，他让“周杰伦”成为一个跨越二十年的超级文化 IP。</p></div></div>
+    <div class="stats"><div class="stat"><b>1979</b><span>出生年份</span></div><div class="stat"><b>2000</b><span>正式出道</span></div><div class="stat"><b>15+</b><span>录音室专辑</span></div><div class="stat"><b>2023</b><span>香港巡演</span></div><div class="stat"><b>4</b><span>金曲奖最佳流行音乐演唱专辑</span></div><div class="stat"><b>至今</b><span>持续创作</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>周杰伦</td><th>英文名</th><td>Jay Chou</td></tr><tr><th>昵称</th><td>杰伦、周董、小公举</td><th>出生</th><td>1979年1月18日，中国台湾台北县林口乡（今新北市）</td></tr><tr><th>籍贯</th><td>福建泉州</td><th>星座 / 血型</th><td>摩羯座 / O 型</td></tr><tr><th>学历</th><td>淡江中学音乐科毕业</td><th>职业</th><td>歌手、词曲作者、音乐制作人、演员、导演</td></tr><tr><th>出道作品</th><td>《龙卷风》（2000，首张专辑《Jay》）</td><th>代表曲目</th><td>《七里香》《青花瓷》《晴天》《夜曲》《双截棍》《稻香》《告白气球》《简单爱》</td></tr><tr><th>唱片公司</th><td>阿尔发音乐 → 杰威尔音乐（2007— ）</td><th>活跃地区</th><td>中国台湾、中国大陆、中国香港、东南亚</td></tr><tr><th>圈内标签</th><td colspan="3">“亚洲流行天王”“华语乐坛的里程碑”；与方文山组成的创作组合被视为华语流行史上最重要的词曲搭档之一。</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：从单亲家庭到音乐班</h2></div>
+    <div class="grid g2"><div class="card"><h3>外婆带大的音乐少年</h3><p>周杰伦出生于台北县林口乡，父母在他年少时离异，他由母亲叶惠美与外婆抚养长大。母亲是美术老师，父亲是物理老师。4岁时母亲为他报了钢琴课，从此他与音乐结下不解之缘。</p><p>他就读淡江中学音乐科，主修钢琴、副修大提琴，古典音乐的严格训练为他日后的和声与编曲打下深厚基础。高中时他开始尝试写歌，/。</p></div><div class="card"><h3>从幕后到台前的曲折出道</h3><p>1997年参加《超级新人王》歌唱比赛未获名次，却因创作的曲谱被评审吴宗宪看中，进入阿尔发音乐担任幕后创作人。最初他的作品并不被看好，曾一连被拒数百首。</p><p>2000年，在吴宗宪的坚持下，他发行首张专辑《Jay》，以《龙卷风》《爱在西元前》等作品惊艳乐坛，从此开启华语流行音乐的新纪元。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：从颠覆者到经典制造机</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">2000—2003</div><h4>颠覆期：新语汇的诞生</h4><p>《Jay》《范特西》《八度空间》《叶惠美》连续推出，《双截棍》《简单爱》《晴天》《以父之名》等作品重新定义华语 R&amp;B 与说唱，销量屡创新高。</p></div><div class="t-item"><div class="t-year">2004—2008</div><h4>巅峰期：中国风与全民金曲</h4><p>《七里香》《十一月的萧邦》《依然范特西》达到事业巅峰，《七里香》《夜曲》《青花瓷》《千里之外》成为全民传唱的经典，确立天王地位。</p></div><div class="t-item"><div class="t-year">2009—2015</div><h4>扩张期：电影与多元创作</h4><p>跨界执导电影《不能说的秘密》《青蜂侠》，音乐上持续推出《跨时代》《惊叹号》《天台》等作品，风格更加多元，并展开大规模世界巡演。</p></div><div class="t-item"><div class="t-year">2016—2020</div><h4>沉淀期：回归与家庭</h4><p>发行《床边故事》《伟大的艺术作品》，网络节目与综艺曝光增加；《说好不哭》与五月天阿信合作成为现象级单曲。</p></div><div class="t-item"><div class="t-year">2021—至今</div><h4>经典期：巡演与长尾</h4><p>《最伟大的作品》专辑与“嘉年华”世界巡演引爆多地，2023年香港、2024—2025年大陆多城巡演一票难求，证明其跨世代号召力。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="album" data-date="20001100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>Jay <span class="tag">首张专辑</span></h3><div class="album-date">2000.11 · 阿尔发音乐 · 国语</div></div></div>
+      <p class="note">出道作。以《龙卷风》《爱在西元前》惊艳乐坛，R&amp;B 与说唱的融合为华语流行开启新语汇。</p>
+      <div class="tracks"><span class="hi">龙卷风</span><span class="hi">爱在西元前</span><span class="hi">可爱女人</span><span class="hi">星晴</span><span>耐心</span><span>娘子</span><span>斗牛</span><span>印第安老斑鸠</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20010900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>范特西 <span class="tag gold">巅峰之作</span></h3><div class="album-date">2001.09 · 阿尔发音乐 · 国语</div></div></div>
+      <p class="note">华语流行史上最具颠覆性的专辑之一。《双截棍》把中国功夫与说唱结合，《简单爱》成为青春代名词。</p>
+      <div class="tracks"><span class="hi">双截棍</span><span class="hi">简单爱</span><span class="hi">开不了口</span><span class="hi">爱在西元前</span><span class="hi">安静</span><span class="hi">爸，我回来了</span><span>威廉古堡</span><span>忍者</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20020700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>八度空间 <span class="tag">畅销</span></h3><div class="album-date">2002.07 · 阿尔发音乐 · 国语</div></div></div>
+      <p class="note">延续高水准，《半岛铁盒》《最后的战役》等作品展现更成熟的叙事与编曲能力。</p>
+      <div class="tracks"><span class="hi">半岛铁盒</span><span class="hi">最后的战役</span><span class="hi">暗号</span><span class="hi">分裂</span><span class="hi">爷爷泡的茶</span><span>火车叨位去</span><span>米兰的小铁匠</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20030700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>叶惠美 <span class="tag gold">经典</span></h3><div class="album-date">2003.07 · 阿尔发音乐 · 国语</div></div></div>
+      <p class="note">以母亲名字命名。《晴天》《以父之名》《东风破》成为传世金曲，“中国风”路线正式确立。</p>
+      <div class="tracks"><span class="hi">晴天</span><span class="hi">以父之名</span><span class="hi">东风破</span><span class="hi">听妈妈的话</span><span class="hi">三年二班</span><span class="hi">同一种调调</span><span class="hi">她的睫毛</span><span>你听得到</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20040800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>七里香 <span class="tag gold">销量巅峰</span></h3><div class="album-date">2004.08 · 阿尔发音乐 · 国语</div></div></div>
+      <p class="note">全亚洲销量冠军。同名主打《七里香》成为千禧年最经典的华语情歌之一。</p>
+      <div class="tracks"><span class="hi">七里香</span><span class="hi">借口</span><span class="hi">外婆</span><span class="hi">我的地盘</span><span class="hi">止战之殇</span><span class="hi">夜曲</span><span class="hi">园游会</span><span>将军</span><span>乱舞春秋</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20051100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>十一月的萧邦 <span class="tag">经典</span></h3><div class="album-date">2005.11 · 阿尔发音乐 · 国语</div></div></div>
+      <p class="note">以肖邦为概念。《夜曲》《发如雪》《黑色毛衣》等奠定其“夜曲系”抒情风格。</p>
+      <div class="tracks"><span class="hi">夜曲</span><span class="hi">发如雪</span><span class="hi">黑色毛衣</span><span class="hi">四面楚歌</span><span class="hi">枫</span><span class="hi">浪漫手机</span><span class="hi">逆鳞</span><span>麦芽糖</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20060900">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">07</span>依然范特西 <span class="tag gold">中国风巅峰</span></h3><div class="album-date">2006.09 · 阿尔发音乐 · 国语</div></div></div>
+      <p class="note">《青花瓷》《千里之外》《本草纲目》将中国风推向高峰，歌词与旋律的古典意象成为华语流行美学标杆。</p>
+      <div class="tracks"><span class="hi">青花瓷</span><span class="hi">千里之外</span><span class="hi">本草纲目</span><span class="hi">听妈妈的话</span><span class="hi">退后</span><span class="hi">红模仿</span><span class="hi">心雨</span><span class="hi">白色大风车</span><span>菊花台</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20071100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">08</span>我很忙 <span class="tag">新公司首作</span></h3><div class="album-date">2007.11 · 杰威尔音乐 · 国语</div></div></div>
+      <p class="note">加盟杰威尔首作。《牛仔很忙》《彩虹》《蒲公英的约定》风格多元。</p>
+      <div class="tracks"><span class="hi">牛仔很忙</span><span class="hi">彩虹</span><span class="hi">蒲公英的约定</span><span class="hi">青花瓷</span><span class="hi">无双</span><span class="hi">扯铃</span><span class="hi">我不配</span><span class="hi">阳光宅男</span><span>甜甜的</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20081000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">09</span>魔杰座 <span class="tag">畅销</span></h3><div class="album-date">2008.10 · 杰威尔音乐 · 国语</div></div></div>
+      <p class="note">《稻香》《说好的幸福呢》成为励志与失恋两大主题的经典。</p>
+      <div class="tracks"><span class="hi">稻香</span><span class="hi">说好的幸福呢</span><span class="hi">给我一首歌的时间</span><span class="hi">花海</span><span class="hi">兰亭序</span><span class="hi">时光机</span><span class="hi">魔杰座</span><span class="hi">流浪诗人</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20100500">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">10</span>跨时代 <span class="tag">革新</span></h3><div class="album-date">2010.05 · 杰威尔音乐 · 国语</div></div></div>
+      <p class="note">以“跨时代”为概念，融入电子与复古元素，《烟花易冷》《超人不会飞》受瞩目。</p>
+      <div class="tracks"><span class="hi">烟花易冷</span><span class="hi">超人不会飞</span><span class="hi">雨下一整晚</span><span class="hi">爱嫁妻</span><span class="hi">自导自演</span><span class="hi">我落泪·情绪零碎</span><span class="hi">跨时代</span><span>嘻哈空姐</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20111100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">11</span>惊叹号 <span class="tag">实验</span></h3><div class="album-date">2011.11 · 杰威尔音乐 · 国语</div></div></div>
+      <p class="note">风格更加前卫大胆，《水手怕水》《Mine Mine》尝试新的节奏语言。</p>
+      <div class="tracks"><span class="hi">水手怕水</span><span class="hi">Mine Mine</span><span class="hi">超跑女神</span><span class="hi">皮影戏</span><span class="hi">你 Avond</span><span class="hi">惊叹号</span><span class="hi">疗伤烧肉粽</span><span class="hi">世界未末日</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20121200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">12</span>十二新作 <span class="tag">多元</span></h3><div class="album-date">2012.12 · 杰威尔音乐 · 国语</div></div></div>
+      <p class="note">《明明就》《红尘客栈》延续抒情与中国风双主线。</p>
+      <div class="tracks"><span class="hi">明明就</span><span class="hi">红尘客栈</span><span class="hi">大笨钟</span><span class="hi">比较浪漫</span><span class="hi">傻笑</span><span class="hi">Mine Mine</span><span class="hi">将军</span><span class="hi"></span><span class="hi">手写的从前</span><span class="hi">哪里都是你</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20140700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">13</span>哎呦，不错哦 <span class="tag">回归</span></h3><div class="album-date">2014.07 · 杰威尔音乐 · 国语</div></div></div>
+      <p class="note">以口头禅命名，《阳明山》《手写的从前》等作品引发话题。</p>
+      <div class="tracks"><span class="hi">阳明山</span><span class="hi">手写的从前</span><span class="hi">算什么男人</span><span class="hi">一口气全念对</span><span class="hi">美人鱼</span><span class="hi">听爸爸的话</span><span class="hi">我要你</span><span class="hi">哎呦，不错哦</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20160600">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">14</span>床边故事 <span class="tag">童话</span></h3><div class="album-date">2016.06 · 杰威尔音乐 · 国语</div></div></div>
+      <p class="note">以童话为概念，《告白气球》成为国民级神曲，《夜的第七章》延续悬疑风格。</p>
+      <div class="tracks"><span class="hi">告白气球</span><span class="hi">夜的第七章</span><span class="hi">床边故事</span><span class="hi">说走就走</span><span class="hi">一点点</span><span class="hi">前世情人</span><span class="hi">英雄</span><span class="hi">不该</span><span class="hi">爱情废柴</span></div>
+    </div>
+
+    <div class="album" data-t="new" data-date="20220700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">15</span>最伟大的作品 <span class="tag alt">近年回归</span></h3><div class="album-date">2022.07 · 杰威尔音乐 · 国语</div></div></div>
+      <p class="note">睽违六年专辑，《最伟大的作品》向艺术史致敬，《最伟大的作品》引发全球话题。</p>
+      <div class="tracks"><span class="hi">最伟大的作品</span><span class="hi">还在流浪</span><span class="hi">错过的烟火</span><span class="hi">粉色海洋</span><span class="hi">等你下课</span><span class="hi">不爱就拉倒</span><span class="hi">红颜如霜</span><span class="hi">Mojito</span><span class="hi">我是如此相信</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>2001</td><td><b><b>双截棍</b></b></td><td>华语说唱的里程碑。将中国功夫意象与嘻哈节奏结合，以极快的语速和戏谑态度，打破华语流行对“正经抒情”的固有认知。</td></tr><tr><td>2003</td><td><b><b>晴天</b></b></td><td>华语青春叙事的巅峰。吉他前奏成为一代人的记忆开关，歌词里的“刮风这天”让无数人想起自己的少年时代。</td></tr><tr><td>2004</td><td><b><b>七里香</b></b></td><td>千禧年最经典的华语情歌之一。同名主打把夏天的气味写成爱情的形状，专辑销量与传唱度均达巅峰。</td></tr><tr><td>2006</td><td><b><b>青花瓷</b></b></td><td>中国风的集大成之作。方文山的歌词以青花瓷为意象，将古典美学嵌入 R&amp;B 旋律，成为华语流行“中国风”的标杆。</td></tr><tr><td>2005</td><td><b><b>夜曲</b></b></td><td>以肖邦夜曲为灵感，将古典钢琴与说唱结合，开创“周氏暗黑抒情”风格，是华语流行中最具辨识度的慢板作品之一。</td></tr><tr><td>2006</td><td><b><b>千里之外</b></b></td><td>与费玉清合唱，跨越两代人的声线交汇，把中国风推向大众化的高峰，至今仍是KTV热门合唱曲。</td></tr><tr><td>2010</td><td><b><b>稻香</b></b></td><td>以童年与家乡为意象的励志之作，在汶川地震后用轻快的旋律传递希望，成为华语流行中最具治愈力的作品之一。</td></tr><tr><td>2016</td><td><b><b>告白气球</b></b></td><td>国民级神曲。轻快的旋律与直白的告白歌词，让这首歌成为短视频时代传播最广的华语歌曲之一。</td></tr><tr><td>2001</td><td><b><b>简单爱</b></b></td><td>以纯粹的青春爱情为主题，旋律简单上口，成为华语“校园情歌”的经典模板。</td></tr><tr><td>2020</td><td><b><b>Mojito</b></b></td><td>与郎朗合作的拉丁风格单曲，展现周杰伦对多元音乐风格的持续探索。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>2000—2001</th><td><b>“Jay”出道演唱会</b><br><span class="sub">以首张专辑为契机举办小型演出，颠覆性的风格迅速吸引年轻听众。</span></td></tr><tr><th>2004</th><td><b>“无与伦比”世界巡回演唱会</b><br><span class="sub">首度大型巡演，覆盖台湾、香港、大陆与东南亚，确立天王级现场号召力。</span></td></tr><tr><th>2007—2009</th><td><b>“我很忙”与“魔杰座”巡演</b><br><span class="sub">舞台制作全面升级，融合魔术、舞蹈与大型装置，成为华语演唱会的制作标杆。</span></td></tr><tr><th>2013—2015</th><td><b>“魔天伦”世界巡回演唱会</b><br><span class="sub">覆盖两岸三地与海外多城，场次与观众规模屡创新高。</span></td></tr><tr><th>2023—2025</th><td><b>“嘉年华”世界巡回演唱会</b><br><span class="sub">2023年香港场引爆热潮，2024—2025年大陆多城巡演一票难求，成为现象级文化事件。</span></td></tr></table></div></div>
+      <div class="card"><h3>近年重要舞台与综艺</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>2020</th><td>《说好不哭》与五月天阿信合作，成为现象级数字单曲。</td></tr><tr><th>2022</th><td>发行专辑《最伟大的作品》，以艺术史为概念的 MV 引发全球讨论。</td></tr><tr><th>2023</th><td>“嘉年华”巡演香港站连开多场，一票难求。</td></tr><tr><th>2024—2025</th><td>大陆多城巡演，带动“周杰伦经济”与城市文旅热潮。</td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>电影：从演员到导演</h3><p>周杰伦2005年主演电影《头文字D》获金马奖、金像奖最佳新人提名，2007年自导自演《不能说的秘密》成为华语青春电影经典，其原创音乐也获得金马奖最佳原创电影歌曲。</p><p>此后参演《青蜂侠》《逆战》等国际制作，并执导《天台爱情》，展现其在影像叙事上的持续探索。</p></div><div class="card"><h3>综艺与公众形象：从“周董”到“小公举”</h3><p>担任《中国好声音》《蒙面唱将》等节目导师，并以幽默亲民的形象活跃于社交媒体，“小公举”的昵称让他与新世代听众建立更亲近的关系。</p><p><div class="callout"><b>分析：</b>周杰伦的跨媒介运营极为成功——音乐建立核心影响力，电影与综艺扩展大众认知，社交媒体维持与年轻听众的连接。这让他在出道二十多年后依然保持顶流地位。</div></p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">他是金曲奖史上获奖次数最多的创作歌手之一，作品兼顾艺术性与商业性。</p><ul><li>2001—2004：连续多年获金曲奖最佳流行音乐演唱专辑奖（《范特西》《叶惠美》《七里香》等）</li><li>多次获金曲奖最佳作曲人、最佳国语男歌手等荣誉</li><li>全球华语音乐榜中榜、MusicRadio 等两岸三地多项大奖</li><li>《不能说的秘密》获金马奖最佳原创电影歌曲</li><li>专辑销量多次获 IFPI 与全球华语唱片销量认证</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>2005：金马奖、金像奖最佳新人提名（《头文字D》）</li><li>2007：《不能说的秘密》获金马奖最佳原创电影歌曲</li><li>2010年代：多次入选“华语流行音乐最具影响力人物”</li><li>2020年代：作品持续领跑流媒体点播与 KTV 点唱榜单</li></ul><p class="sub">音乐与影视双线开花，使他成为华语流行跨界最成功的代表之一。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为歌手</b><p class="sub">他的咬字含混、音色不算传统意义上的“漂亮”，却形成极高的辨识度。他把 R&amp;B 的转音与说唱的节奏感带进华语，让“怎么唱”这件事有了新的可能。</p></div><div><b style="color:var(--accent)">作为创作者</b><p class="sub">他与方文山的组合是华语流行史上最重要的词曲搭档之一。古典和声、爵士、嘻哈与中国风在他手中熔为一炉，专辑概念的完整度在华语乐坛极为罕见。</p></div><div><b style="color:var(--accent)">作为文化符号</b><p class="sub">从2000年代到现在，他的歌是一代人的成长 soundtrack。他让华语流行乐第一次在全球华人圈具备同步的“代际共同记忆”。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>颠覆期（2000—2003）</b><br><span class="sub">以《Jay》《范特西》打破华语流行既有语法，R&amp;B、说唱与中国风的融合让听众耳目一新。</span></td></tr><tr><th style="width:92px">突破</th><td><b>巅峰期（2004—2008）</b><br><span class="sub">《七里香》《青花瓷》等全民金曲奠定天王地位，专辑销量与传唱度达到顶峰。</span></td></tr><tr><th style="width:92px">扩张</th><td><b>多元期（2009—2015）</b><br><span class="sub">跨界电影、巡演版图，音乐风格更加多元，影响力从乐坛扩展到整体娱乐产业。</span></td></tr><tr><th style="width:92px">经典</th><td><b>长尾期（2016—至今）</b><br><span class="sub">《告白气球》《最伟大的作品》持续制造话题，大型巡演一票难求，完成从“当红歌手”到“经典 IP”的转化。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>极高的创作辨识度与稳定性；与方文山的词曲组合形成难以复制的化学反应；作品跨越代际，具备持续的商业与文化价值；巡演票房号召力顶级。</p><p><b style="color:var(--gold)">W 短板：</b>咬字与唱功在乐评中并非无争议；产量不高，专辑间隔较长；部分作品因风格前卫，对年轻听众存在理解门槛。</p><p><b style="color:var(--green)">O 机会：</b>短视频与流媒体让经典曲目持续回潮；巡演经济与城市文旅红利；新一代听众通过父母“安利”重新认识他的作品。</p><p><b style="color:var(--accent)">T 风险：</b>长期高强度巡演对体力与状态构成挑战；过度依赖经典曲目可能稀释新作关注；华语乐坛新人的持续涌现分散市场注意力。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：他如何改变华语流行</h3><p>周杰伦的意义，在于他把华语流行乐从“抒情 singalong”的单一路径中解放出来。在他之前，华语主流情歌的范式基本由邓丽君、李宗盛一脉奠定；他带着古典和声、黑人节奏与含混咬字闯入，让流行歌可以是《双截棍》的戏谑、可以是《以父之名》的暗黑、也可以是《青花瓷》的古典。更重要的是，他与方文山共同建立了一种“华语流行可以高度精致”的信念——歌词可以像诗，编曲可以像电影配乐，专辑可以像日记。理解他，要把他放在“华语流行如何获得现代性”的线索里。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>周杰伦是一位以创作者身份改写华语流行语法的音乐人。</b>他的作品序列是一代人的成长日记：《简单爱》是初恋，《晴天》是青春，《七里香》是夏天，《青花瓷》是古典想象，《稻香》是回望。二十多年过去，这些歌依然在被反复播放、翻唱与引用。</p><p>如果以一个介绍人的身份给出最终判断：<b>他不是技术上最完美的歌手，却是华语流行乐过去二十年里最重要的“作者”之一</b>。当一个音乐人能让一整代人用他的歌标记自己的青春，他的价值早已超越销量与奖项。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科「周杰伦」及各专辑词条、维基百科「周杰伦」、杰威尔音乐公开资料、金曲奖官方记录、Apple Music / Spotify / QQ音乐作品页、演唱会公告与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>周杰伦 JAY CHOU · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

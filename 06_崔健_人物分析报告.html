@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>崔健 CUI JIAN｜专业人物分析报告</title>
+<style>
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"CUI";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.06</div>
+    <h1>崔健<small>CUI JIAN · 1961—</small></h1>
+    <p class="lead">他是中国内地摇滚乐的“教父”。在1980年代的中国，崔健用《一无所有》撕裂了温顺的抒情传统，喊出了一代青年对自我、对时代的困惑与渴望。他不只是歌手，更是一个时代精神的声音。这是一份关于“摇滚如何成为一个时代的心跳”的档案。</p>
+    <div class="meta"><span><b>出生</b> 1961.08.02 · 中国北京</span><span><b>出道</b> 1980年代</span><span><b>活跃</b> 1980年代 — 至今</span><span><b>身份</b> 歌手 / 词曲作者 / 音乐人</span><span><b>报告日期</b> 2026.12.11</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位歌手，是<span class="hl">崔健（Cui Jian）</span>。如果只用一句话概括他：<b>他是中国内地摇滚乐第一人，用《一无所有》开启了内地原创摇滚的时代</b>。1986年，他在北京工人体育馆唱响《一无所有》，那声粗粝的嘶吼，被无数人视为中国摇滚的诞生宣言。此后《新长征路上的摇滚》《一块红布》等作品，成为一个时代无法绕开的文化符号。接下来的这份档案，我会完整地讲一遍他的故事。</div>
+    <div class="grid g3"><div class="card"><h3>① 中国摇滚的起点</h3><p class="sub">《一无所有》被视为中国内地摇滚乐的开山之作，让“摇滚”第一次进入中国大众的视野。</p></div><div class="card"><h3>② 时代的思考者</h3><p class="sub">他的歌词直指一代人的精神困境，既是摇滚，也是哲学与社会的尖锐提问。</p></div><div class="card"><h3>③ 长青的反叛者</h3><p class="sub">数十年过去，他依然保持创作与演出，被视为中国摇滚精神的图腾。</p></div></div>
+    <div class="stats"><div class="stat"><b>1961</b><span>出生年份</span></div><div class="stat"><b>1986</b><span>《一无所有》</span></div><div class="stat"><b>1987</b><span>首张专辑</span></div><div class="stat"><b>1990s</b><span>摇滚巅峰</span></div><div class="stat"><b>2021</b><span>继续巡演</span></div><div class="stat"><b>教父</b><span>尊称</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>崔健</td><th>英文名</th><td>Cui Jian</td></tr><tr><th>昵称</th><td>老崔</td><th>出生</th><td>1961年8月2日，中国北京</td></tr><tr><th>职业</th><td>歌手、词曲作者、小号手</td><th>代表曲目</th><td>《一无所有》《新长征路上的摇滚》《一块红布》《花房姑娘》《假行僧》《我不是不爱你》</td></tr><tr><th>唱片公司</th><td>中国唱片总公司 等</td><th>活跃地区</th><td>中国大陆、中国香港、海外</td></tr><tr><th>圈内标签</th><td colspan="3">“中国摇滚教父”；被视为中国内地原创摇滚乐的开创者与精神象征。</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：从工厂到舞台</h2></div>
+    <div class="grid g2"><div class="card"><h3>文艺家庭的孩子</h3><p>崔健出生于北京一个文艺家庭，父亲是空军文工团的舞蹈演员，母亲是朝鲜族。他自幼学习小号，后来进入北京歌舞团，成为一名专业的小号手。</p><p>在歌舞团的日子里，他接触到大量的外国音乐，尤其是摇滚与爵士，逐渐萌生了自己创作的想法。</p></div><div class="card"><h3>从模仿到创造</h3><p>1980年代初，崔健开始尝试创作具有中国特色的摇滚乐。他把摇滚的节奏、布鲁斯的吉他与中国本土的歌词结合，形成一种全新的声音。</p><p>1986年，他在北京工人体育馆的演出中首唱《一无所有》，引发巨大轰动，被视为中国摇滚乐的诞生时刻。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：从嘶吼到沉淀</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1986</div><h4>起点：《一无所有》</h4><p>在北京工人体育馆首唱《一无所有》，被视为中国内地摇滚的诞生宣言，引发全国性的轰动。</p></div><div class="t-item"><div class="t-year">1987—1989</div><h4>巅峰：首张专辑</h4><p>发行首张专辑《新长征路上的摇滚》，收录《一无所有》《花房姑娘》《假行僧》等经典，成为中国摇滚的奠基之作。</p></div><div class="t-item"><div class="t-year">1990年代</div><h4>深入：时代提问者</h4><p>推出《解决》《红旗下的蛋》等专辑，风格更趋实验与批判，被视为中国最具思想性的摇滚音乐人。</p></div><div class="t-item"><div class="t-year">2000年代</div><h4>沉淀：坚持创作</h4><p>持续发行作品与举办演出，参与各类音乐节与文化活动，坚守摇滚精神。</p></div><div class="t-item"><div class="t-year">2010年代—至今</div><h4>经典化：摇滚图腾</h4><p>多次举办大型巡演与演唱会，2021年“继续撒点野”巡演引发关注，被视为中国摇滚精神的活化石。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="album">录音室专辑</button>
+      <button data-f="ep">EP / 单曲</button>
+      <button data-f="best">精选</button>
+      <button data-f="new">近年（2020—）</button>
+    </div>
+    <div class="album" data-t="album" data-date="19870000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>新长征路上的摇滚 <span class="tag gold">奠基之作</span></h3><div class="album-date">1987 · 中国唱片 · 国语</div></div></div>
+      <p class="note">中国内地第一张摇滚专辑，收录多首传世经典，被视为中国摇滚的出生证明。</p>
+      <div class="tracks"><span class="hi">新长征路上的摇滚</span><span class="hi">一无所有</span><span class="hi">花房姑娘</span><span class="hi">假行僧</span><span class="hi">我不是不爱你</span><span class="hi">出走</span><span class="hi">再回头条</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19910400">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>解决 <span class="tag">思想性</span></h3><div class="album-date">1991 · 中国唱片 · 国语</div></div></div>
+      <p class="note">风格更加实验与尖锐，展现崔健作为“时代提问者”的深度。</p>
+      <div class="tracks"><span class="hi">解决</span><span class="hi">一块红布</span><span class="hi">这儿的空间</span><span class="hi">辛苦的人</span><span class="hi">从头再来</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19940800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>红旗下的蛋 <span class="tag">实验</span></h3><div class="album-date">1994 · 中国唱片 · 国语</div></div></div>
+      <p class="note">融合说唱与摇滚，歌词更具批判性，是崔健最具思想密度的作品之一。</p>
+      <div class="tracks"><span class="hi">红旗下的蛋</span><span class="hi">北京的故事</span><span class="hi">最后的投诉</span><span class="hi">盒子</span><span class="hi">fly</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19981000">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>无能的力量 <span class="tag">沉潜</span></h3><div class="album-date">1998 · 中国唱片 · 国语</div></div></div>
+      <p class="note">风格内敛，展现中年崔健对时代与自我的再思考。</p>
+      <div class="tracks"><span class="hi">无能的力量</span><span class="hi"> Fresh</span><span class="hi">你不要走</span><span class="hi">时代的晚上</span><span class="hi">另一个空间</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20050400">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>给你一点颜色 <span class="tag">回归</span></h3><div class="album-date">2005 · 中国唱片 · 国语</div></div></div>
+      <p class="note">睽违多年的专辑，以更成熟的姿态回归乐坛。</p>
+      <div class="tracks"><span class="hi">给你一点颜色</span><span class="hi">小城故事</span><span class="hi">农村仔</span><span class="hi">蓝骨</span><span class="hi">超越</span></div>
+    </div>
+
+    <div class="album" data-t="new" data-date="20131100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>光冻 <span class="tag alt">近年创作</span></h3><div class="album-date">2013 · 中国唱片 · 国语</div></div></div>
+      <p class="note">近年作品，延续崔健一贯的思考与探索。</p>
+      <div class="tracks"><span class="hi">光冻</span><span class="hi">死不活</span><span class="hi">酷瓜树</span><span class="hi">金色年华</span><span class="hi">滚石</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1986</td><td><b><b>一无所有</b></b></td><td>中国摇滚的诞生宣言。以粗粝的嘶吼和直白的歌词，喊出一代青年的迷茫与渴望，被视为中国内地摇滚的起点。</td></tr><tr><td>1987</td><td><b><b>新长征路上的摇滚</b></b></td><td>以戏谑而深刻的方式，把政治意象与摇滚节奏结合，成为崔健最具标志性的作品之一。</td></tr><tr><td>1991</td><td><b><b>一块红布</b></b></td><td>崔健最具隐喻性的作品，以红布为意象，写出一代人对时代与信仰的复杂情感。</td></tr><tr><td>1987</td><td><b><b>花房姑娘</b></b></td><td>以柔情的旋律与诗意的歌词，展现崔健细腻的一面，是他传唱度最高的作品之一。</td></tr><tr><td>1987</td><td><b><b>假行僧</b></b></td><td>以流浪者的视角写自由与孤独，歌词充满哲思，是崔健最具精神性的作品。</td></tr><tr><td>1991</td><td><b><b>解决</b></b></td><td>以尖锐的提问方式直面时代问题，是崔健最具批判性的作品。</td></tr><tr><td>1994</td><td><b><b>红旗下的蛋</b></b></td><td>融合说唱与摇滚，以象征性的语言写时代的变迁，是崔健最具实验性的作品。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>个人演唱会 / 巡演</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1986</th><td><b>北京工人体育馆</b><br><span class="sub">首唱《一无所有》，被视为中国摇滚的诞生时刻。</span></td></tr><tr><th>1990年代</th><td><b>大型摇滚演出</b><br><span class="sub">举办多场具有历史意义的摇滚演唱会，成为中国摇滚现场的标志性人物。</span></td></tr><tr><th>2000—2010年代</th><td><b>持续巡演</b><br><span class="sub">坚持在全国各地举办演出，参与各大音乐节，坚守摇滚精神。</span></td></tr><tr><th>2021</th><td><b>“继续撒点野”巡演</b><br><span class="sub">引发广泛关注，证明其跨越时代的号召力。</span></td></tr></table></div></div>
+      <div class="card"><h3>后世影响</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1990年代</th><td>影响了中国内地整整一代摇滚音乐人。</td></tr><tr><th>2010年代</th><td>多次获颁“中国摇滚贡献”荣誉，被视为教父级人物。</td></tr><tr><th>2020年代</th><td>作品在流媒体与音乐节持续回潮，影响新一代听众。</td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与综艺：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>影视与纪录片中的崔健</h3><p>崔健曾参与电影《蓝色骨头》的执导与音乐创作，也多次出现在关于中国摇滚的纪录片中，成为这段历史最重要的见证者与主角。</p><p>他的音乐频繁出现在反映中国社会变迁的影视作品中，成为时代情绪的声音符号。</p></div><div class="card"><h3>文化意义：不止于音乐</h3><p>崔健的意义远超音乐本身。在1980年代的中国，他的歌是一种思想的启蒙，让一代人开始思考自我与时代的关系。</p><p><div class="callout"><b>分析：</b>崔健是中国流行文化史上少有的“思想家型”歌手。他的每一首歌都像一次提问，迫使听众面对真实。这种重量，是他在数十年后依然被尊崇的原因。</div></p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><p class="sub" style="margin-bottom:12px">他的奖项无法完全衡量其历史地位——他是一个时代的开端。</p><ul><li>中国摇滚乐多项开创性荣誉</li><li>多次获评“中国最具影响力音乐人”</li><li>2010年代：获多项“中国摇滚终身成就”荣誉</li></ul></div>
+      <div class="card"><h3>影视 / 其他</h3><ul><li>《蓝色骨头》等电影音乐创作</li><li>多部中国摇滚纪录片的主角</li></ul><p class="sub">他是理解中国当代流行文化绕不开的符号。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">作为歌手</b><p class="sub">他那粗粝、不修饰的嗓音本身就是一种态度。他不追求美声，而追求真实——那种不加掩饰的嘶吼，成为一个时代最直接的心跳。</p></div><div><b style="color:var(--accent)">作为创作者</b><p class="sub">他把摇滚、布鲁斯、说唱与中国本土议题结合，创造出独一无二的中国摇滚语言，歌词兼具诗意与批判性。</p></div><div><b style="color:var(--accent)">作为文化符号</b><p class="sub">他是中国内地摇滚的教父，更是一代青年精神的代言人。他的歌是理解1980年代以来中国社会心理的重要文本。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>小号手时期（1980年代初）</b><br><span class="sub">在歌舞团任小号手，接触西方摇滚与爵士，萌生创作想法。</span></td></tr><tr><th style="width:92px">诞生</th><td><b>摇滚开创期（1986—1989）</b><br><span class="sub">《一无所有》与首张专辑开启中国摇滚时代，成为划时刻的文化事件。</span></td></tr><tr><th style="width:92px">深入</th><td><b>思想实验期（1990年代）</b><br><span class="sub">《解决》《红旗下的蛋》等作品更具批判性与实验性，深化其思想者形象。</span></td></tr><tr><th style="width:92px">图腾</th><td><b>坚持与传承（2000—至今）</b><br><span class="sub">持续创作与演出，成为跨越世代的摇滚图腾。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>作为中国摇滚开创者的历史地位无可撼动；作品的思想深度在华语流行中极为罕见；跨越世代的精神号召力强。</p><p><b style="color:var(--gold)">W 短板：</b>作品风格较为严肃，受众小众；在特定语境下部分作品传播受限；产量不高。</p><p><b style="color:var(--green)">O 机会：</b>摇滚文化在音乐节与短视频平台的回潮；年轻一代对中国摇滚历史的追溯与再发现。</p><p><b style="color:var(--accent)">T 风险：</b>经典被符号化消费可能稀释其思想内核；年龄增长带来的创作与演出体力挑战。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：他为什么重要</h3><p>崔健的重要性，不在于他卖出多少唱片，而在于他让“摇滚”这件事在中国内地成为可能。在《一无所有》之前，中国的流行音乐是温顺的、抒情的；他带来了粗粝、质疑与个体的声音。他的歌像一次次思想实验，把个人与时代的关系、信仰与困惑，赤裸地呈现在听众面前。理解他，要理解他是中国流行文化史上最稀缺的“真实之声”。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位歌手到底是谁？</h3><p style="font-size:17px"><b>崔健是一位用摇滚为一个时代“发声”的音乐人。</b>他的《一无所有》《一块红布》《假行僧》不仅是歌曲，更是一代中国青年精神史的注脚。他证明了音乐可以是思想，可以是态度，可以是一个时代的心跳。</p><p>如果以一个介绍人的身份给出最终判断：<b>他不是最主流的歌手，却是中国内地摇滚乐不可替代的起点</b>。当一个声音能定义一个时代的开端，他的价值早已超越音乐本身。这也是为什么，今天介绍这位歌手，依然有意义。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本系列报告基于公开可查的百科条目、唱片平台（QQ音乐 / KKBOX / Apple Music / Spotify / MusicBrainz / Discogs）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：百度百科「崔健」及各专辑词条、维基百科「崔健」、中国摇滚历史资料、唱片目录与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>崔健 CUI JIAN · 人物深度档案｜整理日期：2026-12-11｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  // 唱片目录筛选
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{
+      a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';
+    });
+  }));
+  // 回到顶部
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{
+    topBtn.style.display=window.scrollY>600?'block':'none';
+  });
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
